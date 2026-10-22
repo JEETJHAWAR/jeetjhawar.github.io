@@ -45,19 +45,19 @@
           "Masters' Summit MUN",
           "2024 & 2025"
         ],
-        "desc": "Back-to-back Best Delegate at Masters' Summit MUN — first in UNCSW representing Brazil (June 2024), then again in August 2025. Two different agendas, the same method: deep committee research, evidence-first argumentation and coalition-building that holds up over long sessions. Came with a ₹15,000 cash prize.",
+        "desc": "Back-to-back Best Delegate at Masters' Summit MUN. First in UNCSW representing Brazil (June 2024), then representing South Africa in UNDP at the summit's third edition (1–3 August 2025, Acropolis Group of Institutions, Indore), which came with a ₹15,000 cash prize. Two different committees and agendas, the same method: deep committee research, evidence-first argumentation and coalition-building that holds up over long sessions.",
         "metrics": [
           [
             "Best Delegate",
-            "UNCSW · June 2024"
+            "UNCSW (Brazil) · Jun 2024"
           ],
           [
             "Best Delegate",
-            "Masters' Summit · Aug 2025"
+            "UNDP (South Africa) · Aug 2025"
           ],
           [
             "₹15,000",
-            "cash prize"
+            "cash prize · 2025"
           ]
         ],
         "pills": [
@@ -68,6 +68,8 @@
         ]
       },
       "proof": [
+        "masters-summit-2025-best-delegate",
+        "masters-summit-2025-participation",
         "masters-summit-2024-best-delegate",
         "masters-summit-2024-participation"
       ]
@@ -420,6 +422,22 @@
       "date": "19 Jul 2026",
       "img": "images/certificates/chess-day-trophy-2026-first.jpg",
       "thumb": "images/certificates/thumbs/chess-day-trophy-2026-first.jpg"
+    },
+    {
+      "id": "masters-summit-2025-best-delegate",
+      "title": "Best Delegate — UNDP (South Africa)",
+      "issuer": "Masters' Summit 2025 (third edition) · Acropolis Group of Institutions, Indore",
+      "date": "1–3 Aug 2025",
+      "img": "images/certificates/masters-summit-2025-best-delegate.jpg",
+      "thumb": "images/certificates/thumbs/masters-summit-2025-best-delegate.jpg"
+    },
+    {
+      "id": "masters-summit-2025-participation",
+      "title": "Delegate — UNDP (participation)",
+      "issuer": "Masters' Summit 2025 (third edition) · Acropolis Group of Institutions, Indore",
+      "date": "1–3 Aug 2025",
+      "img": "images/certificates/masters-summit-2025-participation.jpg",
+      "thumb": "images/certificates/thumbs/masters-summit-2025-participation.jpg"
     },
     {
       "id": "masters-summit-2024-best-delegate",

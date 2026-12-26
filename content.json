@@ -2,19 +2,19 @@
   "heroBackground": "images/hero-starfield-v2.jpg",
   "heroCards": [
     {
+      "num": "10 clubs",
+      "label": "on the council platform I built",
+      "modal": "council"
+    },
+    {
       "num": "₹1.67L",
       "label": "SEQUEL 26 ticket sales",
       "modal": "sequel"
     },
     {
-      "num": "100+",
-      "label": "B2B contacts tracked",
-      "modal": "pipeline"
-    },
-    {
-      "num": "🎲 3 games",
-      "label": "Blind Bluff — live storefront",
-      "modal": "blindbluff"
+      "num": "🏆 ×2",
+      "label": "Best Delegate — MUN",
+      "modal": "ach-0"
     },
     {
       "num": "1,000+",
@@ -22,9 +22,9 @@
       "modal": "headboy"
     },
     {
-      "num": "🏆 ×2",
-      "label": "Best Delegate — MUN",
-      "modal": "ach-0"
+      "num": "100+",
+      "label": "B2B contacts tracked",
+      "modal": "pipeline"
     },
     {
       "num": "♟ 1st",

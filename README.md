@@ -1,20 +1,21 @@
 # Jeet Jhawar — Portfolio
 
-Netflix-inspired personal portfolio, streamed in monochrome with a touch of space.
+Netflix-inspired personal portfolio with a touch of space.
 
 **Live site:** deployed via GitHub Pages.
 
 ## Structure
 
-- `index.html` — the whole site (single file: markup, styles, scripts)
-- `images/` — campus photos and stock imagery (Unsplash, free license)
-- `assets/` — downloadable resume (`Jeet_Jhawar_Resume.docx` — grey & white template, plus PDF)
+- `index.html` — the main page (single file: markup, styles, scripts; work and education pop-ups live in `MODALS`)
+- `content.json` — hero boxes, achievements, courses and certificates (also editable at `/admin.html`)
+- `readability/` — Readable, a standalone readability checker (`ENGINE.md` documents the scoring; `node readability/engine.test.js` runs its tests)
+- `images/` — `film/` project screenshots, `real/` own photos, `certificates/` masked scans, `share-card.jpg` link preview
+- `assets/` — resume (`.docx` + PDF) and the combined certificates PDF
+- `404.html`, `robots.txt`, `sitemap.xml` — served by GitHub Pages
 
 ## Editing
 
-The site is a single static HTML file — edit `index.html` and push. No build step.
-
-To update the resume download, replace the files in `assets/`.
+No build step: edit and push to `main`. When `readability/` files change, bump the `?v=` in its `index.html`.
 
 ## Local preview
 

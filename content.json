@@ -2,33 +2,18 @@
   "heroBackground": "images/hero-starfield-v2.jpg",
   "heroCards": [
     {
-      "num": "10 clubs",
-      "label": "on the council platform I built",
-      "modal": "council"
-    },
-    {
-      "num": "₹1.67 lakh",
-      "label": "SEQUEL 26 ticket sales",
-      "modal": "sequel"
-    },
-    {
-      "num": "100+",
-      "label": "sponsor contacts tracked",
-      "modal": "pipeline"
-    },
-    {
-      "num": "99.98",
-      "label": "percentile in CUET",
+      "num": "99+ percentile",
+      "label": "in CUET, JIPMAT and BMSAT",
       "modal": "ach-1"
     },
     {
-      "num": "2×",
-      "label": "Best Delegate at Masters' Summit",
+      "num": "2× Best Delegate",
+      "label": "Masters' Summit MUN, 2024 and 2025",
       "modal": "ach-0"
     },
     {
-      "num": "1st",
-      "label": "Under-20 rapid chess, 2026",
+      "num": "1st in chess",
+      "label": "Under-20 rapid tournament, 2026",
       "modal": "ach-2"
     }
   ],
@@ -75,29 +60,29 @@
       ]
     },
     {
-      "tag": "99.98 percentile",
-      "title": "99.98 percentile in CUET",
-      "sub": "General Aptitude Test · 2025",
-      "img": "images/real/cuet-9998.jpg",
+      "tag": "99+ percentile",
+      "title": "99+ percentile in three entrance exams",
+      "sub": "CUET 99.98 · JIPMAT 99.22 · BMSAT 99.18",
+      "img": "images/real/exams-99plus.jpg",
       "modal": {
-        "title": "99.98 percentile in CUET",
+        "title": "99+ percentile in three entrance exams",
         "meta": [
-          "CUET General Aptitude Test",
+          "CUET · JIPMAT · BMSAT",
           "2025"
         ],
-        "desc": "Scored in the 99.98th percentile in the CUET General Aptitude Test. In the same season: 99.29 percentile in JIPMAT, 99.18 percentile in BMSAT, and cleared IPMAT Rohtak.",
+        "desc": "Three national-level entrance exams in one season, all above the 99th percentile: 99.98 in the CUET General Aptitude Test, 99.22 in JIPMAT and 99.18 in BMSAT. Also cleared IPMAT Rohtak.",
         "metrics": [
           [
             "99.98",
-            "percentile, CUET GAT"
+            "CUET (GAT)"
           ],
           [
-            "99.29",
-            "percentile, JIPMAT"
+            "99.22",
+            "JIPMAT"
           ],
           [
             "99.18",
-            "percentile, BMSAT"
+            "BMSAT"
           ]
         ],
         "pills": [

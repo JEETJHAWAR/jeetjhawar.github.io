@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jeet Jhawar | BMS student at IIM Kozhikode</title>
-<meta name="description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Built the Students' Council's website and portal, event ticketing and an online store. Open to internships.">
+<meta name="description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Projects, experience and coursework. Open to internships in AI and automation, operations, finance and marketing.">
 <link rel="canonical" href="https://jeetjhawar.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jeetjhawar.github.io/">
 <meta property="og:title" content="Jeet Jhawar | BMS student at IIM Kozhikode">
-<meta property="og:description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Built the Students' Council's website and portal, event ticketing and an online store. Open to internships.">
+<meta property="og:description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Projects, experience and coursework. Open to internships in AI and automation, operations, finance and marketing.">
 <meta property="og:image" content="https://jeetjhawar.github.io/images/share-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jeet Jhawar", "url": "https://jeetjhawar.github.io/", "email": "mailto:jeetjhawar700@gmail.com", "affiliation": {"@type": "CollegeOrUniversity", "name": "Indian Institute of Management Kozhikode"}, "sameAs": ["https://linkedin.com/in/jeetjhawar", "https://github.com/JEETJHAWAR", "https://www.instagram.com/jeetjhawar_/"]}</script>
 <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='white' text-anchor='middle'%3EJJ%3C/text%3E%3C/svg%3E">
-<link rel="preload" as="image" href="images/work/council-home.jpg">
+<link rel="preload" as="image" href="images/hero-starfield-v2.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -116,16 +116,16 @@
     background: radial-gradient(ellipse 55% 60% at 78% 42%, rgba(42,120,196,0.38), transparent 70%), linear-gradient(to bottom, rgba(7,10,18,0.25), var(--bg) 96%);
   }
   #stars { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.8; }
-  .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 56px; align-items: center; }
+  .hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: minmax(0, 1fr); }
   .hero-open {
     display: inline-flex; align-items: center; gap: 9px; margin-bottom: 24px; padding: 7px 14px 7px 12px;
     border: 1px solid rgba(70,211,105,0.4); border-radius: 99px; background: rgba(70,211,105,0.09);
     font-size: 0.82rem; font-weight: 600; color: #a6eeb8;
   }
   .hero-open::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--c-green); }
-  h1.hero-title { font-weight: 850; font-stretch: 116%; font-size: clamp(3rem, 6.3vw, 5.6rem); line-height: 0.94; letter-spacing: -0.025em; color: var(--white); }
+  h1.hero-title { font-weight: 850; font-stretch: 116%; font-size: clamp(3.2rem, 11.2vw, 9.6rem); line-height: 0.92; letter-spacing: -0.025em; color: var(--white); }
   .hero-role { margin: 20px 0 14px; font-size: clamp(1.02rem, 1.4vw, 1.2rem); font-weight: 600; color: var(--c-magenta); }
-  .hero-desc { max-width: 520px; margin-bottom: 30px; font-size: 1.04rem; line-height: 1.65; color: var(--grey-1); }
+  .hero-desc { max-width: 560px; margin-bottom: 30px; font-size: 1.1rem; line-height: 1.65; color: var(--grey-1); }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn-play, .btn-info {
     display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 8px;
@@ -139,20 +139,8 @@
   .hero-sub { margin-top: 16px; font-size: 0.84rem; color: var(--grey-2); }
   .hero-sub a { color: var(--grey-1); text-underline-offset: 3px; }
 
-  /* Real screens of real projects, stacked like windows */
-  .hero-screens { position: relative; aspect-ratio: 10 / 8.6; }
-  .win {
-    position: absolute; display: block; padding: 0; border: 1px solid rgba(160,205,250,0.24); border-radius: 12px; overflow: hidden; background: #0b1220; cursor: pointer;
-    box-shadow: 0 30px 70px rgba(0,0,0,0.6); transition: transform 0.45s cubic-bezier(0.2,0.8,0.2,1), border-color 0.3s;
-  }
-  .win img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
-  .win-a { width: 82%; right: 0; top: 13%; z-index: 2; }
-  .win-b { width: 50%; left: 0; bottom: 0; z-index: 3; }
-  .win-c { width: 46%; left: 3%; top: 0; z-index: 1; }
-  .win:hover, .win:focus-visible { transform: translateY(-8px); border-color: var(--c-magenta); }
-  .win-tag { position: absolute; right: 10px; bottom: 10px; padding: 5px 10px; border-radius: 6px; background: rgba(5,9,17,0.86); color: var(--white); font: 600 0.74rem 'Inter', sans-serif; }
   .hero-stats {
-    position: relative; z-index: 2; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-top: 72px;
+    position: relative; z-index: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; margin-top: 72px;
     border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
   }
   .hstat { padding: 22px 18px 22px 0; cursor: pointer; }
@@ -185,27 +173,24 @@
     background: var(--card); border: 1px solid var(--line); border-radius: 14px; transition: opacity 0.7s ease, transform 0.7s ease, border-color 0.25s, background 0.25s;
   }
   .wcard.half { grid-column: span 3; }
-  .wcard.lead { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
   .wcard:hover, .wcard:focus-visible { border-color: rgba(125,211,252,0.6); background: var(--card-hi); }
   .w-shot { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: #0a101b; }
-  .wcard.lead .w-shot { aspect-ratio: auto; min-height: 430px; }
   .w-shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.7s cubic-bezier(0.2,0.8,0.2,1); }
   .wcard:hover .w-shot > img:first-child { transform: scale(1.025); }
-  .w-shot img.next { opacity: 0; animation: shotSwap 15s ease-in-out infinite; }
-  .w-shot img.next + img.next { animation-delay: 5s; }
-  @keyframes shotSwap { 0%, 26% { opacity: 0; } 33%, 60% { opacity: 1; } 67%, 100% { opacity: 0; } }
   .w-body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
-  .wcard.lead .w-body { justify-content: center; padding: 40px; }
   .w-meta { font-size: 0.84rem; color: var(--grey-2); }
   .w-body h3 { margin: 8px 0 8px; font-size: 1.28rem; font-weight: 750; letter-spacing: -0.012em; line-height: 1.2; color: var(--white); }
-  .wcard.lead h3 { font-size: clamp(1.7rem, 2.7vw, 2.3rem); font-weight: 800; margin: 12px 0 14px; }
   .w-body p { font-size: 0.94rem; line-height: 1.6; color: var(--grey-2); }
-  .wcard.lead p { font-size: 1.02rem; color: var(--grey-1); }
-  .w-facts { display: flex; gap: 32px; margin: 26px 0 0; list-style: none; }
-  .w-facts b { display: block; font-family: 'Archivo', sans-serif; font-size: 1.6rem; font-weight: 800; color: var(--white); }
-  .w-facts li { font-size: 0.84rem; color: var(--grey-2); }
   .w-more { margin-top: auto; padding-top: 18px; font-size: 0.88rem; font-weight: 600; color: var(--c-magenta); }
-  .wcard.lead .w-more { margin-top: 0; padding-top: 28px; }
+
+  .small-work { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 32px; margin: 44px var(--pad) 0; }
+  .small-work h3 { padding-top: 17px; font-size: 1.05rem; font-weight: 700; color: var(--white); }
+  .srow { display: grid; grid-template-columns: 200px minmax(0, 1fr) auto; gap: 24px; align-items: baseline; padding: 16px 0; border-top: 1px solid var(--line); cursor: pointer; }
+  .srow:last-child { border-bottom: 1px solid var(--line); }
+  .srow b { font-weight: 600; color: var(--white); transition: color 0.2s; }
+  .srow:hover b { color: var(--c-magenta); }
+  .srow p { font-size: 0.94rem; line-height: 1.5; color: var(--grey-2); }
+  .srow span { font-size: 0.86rem; color: var(--grey-3); }
 
   /* ───────────────────────── EXPERIENCE ───────────────────────── */
   .exp-list { margin: 0 var(--pad); border-top: 1px solid var(--line); }
@@ -436,12 +421,8 @@
     .foot-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 1020px) {
-    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
-    .hero-screens { max-width: 640px; }
-    .hero-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 56px; }
+    .hero-stats { margin-top: 56px; }
     .wcard, .wcard.half { grid-column: span 3; }
-    .wcard.lead { grid-template-columns: 1fr; }
-    .wcard.lead .w-shot { aspect-ratio: 16 / 10; min-height: 0; }
     .exp { grid-template-columns: 130px minmax(0, 1fr); }
     .exp img { display: none; }
     .genre-grid, .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -454,13 +435,16 @@
     .row-section, #experience { padding-top: 76px; }
     .row-head { margin-bottom: 26px; }
     .hero-actions > * { flex: 1 1 auto; justify-content: center; }
-    .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 44px; }
-    .hstat { padding: 16px 12px 16px 0; }
+    .hero-stats { grid-template-columns: 1fr; margin-top: 44px; }
+    .hstat { padding: 14px 0; }
+    .hstat + .hstat { border-top: 1px solid var(--line); }
     .work-grid { grid-template-columns: 1fr; gap: 16px; }
-    .wcard, .wcard.half, .wcard.lead { grid-column: auto; }
-    .wcard.lead .w-body { padding: 24px; }
+    .wcard, .wcard.half { grid-column: auto; }
     .exp { grid-template-columns: 1fr; gap: 6px; padding: 24px 0; }
     .edu-grid, .genre-grid, .course-grid { grid-template-columns: 1fr; }
+    .small-work { grid-template-columns: 1fr; gap: 10px; }
+    .srow { grid-template-columns: 1fr auto; gap: 4px 12px; }
+    .srow p { grid-column: 1 / -1; order: 3; }
     .edu-grid { gap: 30px; }
     .course-card p { display: none; }
     .row-arrow { display: none; }
@@ -498,9 +482,9 @@
   <div class="hero-grid">
     <div>
       <div class="hero-open">Open to internships</div>
-      <h1 class="hero-title">Jeet <br>Jhawar</h1>
+      <h1 class="hero-title">Jeet Jhawar</h1>
       <p class="hero-role">BMS (Honours) student at IIM Kozhikode</p>
-      <p class="hero-desc">I build things people use, and run the business side around them. I built the Students' Council's website and portal, led a freshers' night that sold ₹1.67 lakh in tickets, and started Blind Bluff, a small games brand.</p>
+      <p class="hero-desc">I like building small, useful things and running the operations around them. Looking for internships in AI and automation, operations, finance or marketing.</p>
       <div class="hero-actions">
         <a class="btn-play" href="assets/Jeet_Jhawar_Resume.pdf" download>
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 16l-6-6h4V2h4v8h4l-6 6zm-8 2h16v4H4v-4z"/></svg>
@@ -512,11 +496,6 @@
         </a>
       </div>
       <p class="hero-sub">Updated Dec 2026. Also as a <a href="assets/Jeet_Jhawar_Resume.docx" download>Word file</a>.</p>
-    </div>
-    <div class="hero-screens">
-      <button class="win win-c" data-modal="readable" aria-label="Readable, a readability checker"><img src="images/work/readable.jpg" alt=""></button>
-      <button class="win win-a" data-modal="council" aria-label="Students' Council platform"><img src="images/work/council-home.jpg" alt=""><span class="win-tag">Students' Council platform</span></button>
-      <button class="win win-b" data-modal="sequel" aria-label="SEQUEL 26 ticketing site"><img src="images/work/sequel-tickets.jpg" alt=""><span class="win-tag">SEQUEL 26 ticketing</span></button>
     </div>
   </div>
   <div class="hero-stats" id="heroStats"></div>
@@ -531,13 +510,12 @@
     <p class="row-kicker">Open any project for the details and a link to the real thing.</p>
   </div>
   <div class="work-grid">
-    <div class="wcard lead reveal" data-modal="council" tabindex="0" role="button" aria-label="Students' Council platform">
-      <div class="w-shot"><img src="images/work/council-home.jpg" alt="" loading="lazy" decoding="async"><img class="next" src="images/work/council-events.jpg" alt="" loading="lazy" decoding="async"><img class="next" src="images/work/council-committees.jpg" alt="" loading="lazy" decoding="async"></div>
+    <div class="wcard half reveal" data-modal="council" tabindex="0" role="button" aria-label="Students' Council platform">
+      <div class="w-shot"><img src="images/work/council-home.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="w-body">
         <div class="w-meta"><span class="match">Live</span> · Oct 2026 – Present</div>
         <h3>Students' Council platform</h3>
-        <p>The council's public website and its members' portal, built solo with Claude Code. Events, calendar, gallery and search on the outside; tasks, attendance, chat, documents and budgets behind the login.</p>
-        <ul class="w-facts"><li><b>4</b>committees</li><li><b>10</b>clubs</li><li><b>2</b>sides, one system</li></ul>
+        <p>A website and members' portal for our council: events and notices in public, tasks, attendance and budgets behind a login.</p>
         <span class="w-more">How it works</span>
       </div>
     </div>
@@ -552,17 +530,7 @@
       </div>
     </div>
 
-    <div class="wcard half reveal" data-modal="sequel" tabindex="0" role="button" aria-label="SEQUEL 26, freshers' night">
-      <div class="w-shot"><img src="images/work/sequel-tickets.jpg" alt="" loading="lazy" decoding="async"></div>
-      <div class="w-body">
-        <div class="w-meta">Overall lead · Sep 2026</div>
-        <h3>SEQUEL 26, freshers' night</h3>
-        <p>Led a six-person team and built the QR-pass ticketing. 150+ passes sold, ₹1.67 lakh in ticket sales, full P&amp;L in two days.</p>
-        <span class="w-more">See the event</span>
-      </div>
-    </div>
-
-    <div class="wcard  reveal" data-modal="growth-tools" tabindex="0" role="button" aria-label="Sales and marketing">
+    <div class="wcard reveal" data-modal="growth-tools" tabindex="0" role="button" aria-label="Sales and marketing">
       <div class="w-shot"><img src="images/real/nextgenix-strategy-cover.jpg" style="object-position: left" alt="" loading="lazy" decoding="async"></div>
       <div class="w-body">
         <div class="w-meta">NextGenix · Jul – Sep 2026</div>
@@ -572,43 +540,37 @@
       </div>
     </div>
 
-    <div class="wcard  reveal" data-modal="retail" tabindex="0" role="button" aria-label="Retail sales analysis">
-      <div class="w-shot"><img src="images/film/ra-1.jpg" alt="" loading="lazy" decoding="async"></div>
-      <div class="w-body">
-        <div class="w-meta">Data analysis · 2026</div>
-        <h3>Retail sales analysis</h3>
-        <p>1,000 invoices, three branches. The best weekday out-earns the worst by 48%.</p>
-        <span class="w-more">See the findings</span>
-      </div>
-    </div>
-
-    <div class="wcard  reveal" data-modal="readable" tabindex="0" role="button" aria-label="Readable">
-      <div class="w-shot"><img src="images/work/readable.jpg" alt="" loading="lazy" decoding="async"></div>
-      <div class="w-body">
-        <div class="w-meta"><span class="match">Live</span> · Oct 2026</div>
-        <h3>Readable</h3>
-        <p>A free readability checker that shows which sentences are hard to read, and how to fix them.</p>
-        <span class="w-more">Try it</span>
-      </div>
-    </div>
-
-    <div class="wcard half reveal" data-modal="game-night" tabindex="0" role="button" aria-label="Browser games for 100 players">
+    <div class="wcard reveal" data-modal="game-night" tabindex="0" role="button" aria-label="Induction-week games">
       <div class="w-shot"><img src="images/film/gn-1.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="w-body">
         <div class="w-meta">Induction week · 2026</div>
-        <h3>Browser games for 100 players</h3>
-        <p>An escape room, a murder mystery and a live quiz, all running in the browser on real players.</p>
+        <h3>Induction-week games</h3>
+        <p>An escape room, a murder mystery and a live quiz, all running in the browser.</p>
         <span class="w-more">See the games</span>
       </div>
     </div>
 
-    <div class="wcard half reveal" data-modal="automation" tabindex="0" role="button" aria-label="Automations that replaced manual work">
+    <div class="wcard reveal" data-modal="automation" tabindex="0" role="button" aria-label="Small automations">
       <div class="w-shot"><img src="images/real/lead-scraper-code.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="w-body">
         <div class="w-meta">Python · 2026</div>
-        <h3>Automations that replaced manual work</h3>
+        <h3>Small automations</h3>
         <p>Interview confirmations over WhatsApp, weather alerts for 200+ cities, and searchable council records.</p>
         <span class="w-more">See the tools</span>
+      </div>
+    </div>
+  </div>
+  <div class="small-work reveal">
+    <h3>Smaller projects</h3>
+    <div>
+      <div class="srow" data-modal="sequel" tabindex="0" role="button">
+        <b>SEQUEL 26</b><p>Our batch's freshers' night, run by a team of six. I built the ticketing site.</p><span>Sep 2026</span>
+      </div>
+      <div class="srow" data-modal="readable" tabindex="0" role="button">
+        <b>Readable</b><p>A free tool that shows which sentences are hard to read, and how to fix them.</p><span>Oct 2026</span>
+      </div>
+      <div class="srow" data-modal="retail" tabindex="0" role="button">
+        <b>Retail sales analysis</b><p>What 1,000 supermarket invoices say about when people shop.</p><span>2026</span>
       </div>
     </div>
   </div>
@@ -625,7 +587,7 @@
       <div>
         <h3>Council Member</h3>
         <div class="exp-org">Students' Council, IIM Kozhikode</div>
-        <p>Built the council's website and portal. Run campus event logistics and budgets, keep a pipeline of 100+ sponsor contacts, and built the sponsorship plan for Kaivalya, the first annual BMS fest (February 2027).</p>
+        <p>Event logistics, budgets and sponsor outreach, including the sponsorship plan for Kaivalya, the first annual BMS fest (February 2027).</p>
       </div>
       <img src="images/real/iimk-rangeela-crowd.jpg" alt="" loading="lazy" decoding="async">
     </div>
@@ -724,6 +686,7 @@
 <section class="row-section" id="courses">
   <div class="row-head reveal">
     <h2 class="row-title">Courses and certifications</h2>
+    <p class="row-kicker">The courses most relevant to business, finance and tech.</p>
   </div>
   <div class="course-grid" id="courseGrid"></div>
 </section>

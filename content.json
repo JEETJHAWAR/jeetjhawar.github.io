@@ -209,6 +209,46 @@
   ],
   "courses": [
     {
+      "name": "Business and Management",
+      "org": "IIM Kozhikode · BMS 101",
+      "when": "Semester I, 2025–26",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "How managers create value: strategy, the core business functions, entrepreneurship and governance, taught through cases and a factory visit.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Creating and Managing Customers",
+      "org": "IIM Kozhikode · BMS 201",
+      "when": "Semester II, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Segmentation, targeting and positioning, consumer behaviour, marketing cases and a capstone project.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Organisational Behaviour",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Leadership, culture, power and politics, conflict and change, and diversity and inclusion, through cases such as Southwest Airlines and Yelp.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Introduction to Law",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Contract law and remedies for breach, trademarks and intellectual property, and e-commerce law, taught through case presentations.",
+      "link": "",
+      "group": "Business"
+    },
+    {
       "name": "Introduction to Accounting and Finance",
       "org": "IIM Kozhikode · BMS 105",
       "when": "Semester I, 2025–26",
@@ -287,46 +327,6 @@
       "topics": "Working out what data a real system needs, starting with Bharat Petroleum's dealer rewards programme, and presenting it in charts.",
       "link": "",
       "group": "Computing and optimisation"
-    },
-    {
-      "name": "Business and Management",
-      "org": "IIM Kozhikode · BMS 101",
-      "when": "Semester I, 2025–26",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "How managers create value: strategy, the core business functions, entrepreneurship and governance, taught through cases and a factory visit.",
-      "link": "",
-      "group": "Business"
-    },
-    {
-      "name": "Creating and Managing Customers",
-      "org": "IIM Kozhikode · BMS 201",
-      "when": "Semester II, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Segmentation, targeting and positioning, consumer behaviour, marketing cases and a capstone project.",
-      "link": "",
-      "group": "Business"
-    },
-    {
-      "name": "Organisational Behaviour",
-      "org": "IIM Kozhikode",
-      "when": "Semester III, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Leadership, culture, power and politics, conflict and change, and diversity and inclusion, through cases such as Southwest Airlines and Yelp.",
-      "link": "",
-      "group": "Business"
-    },
-    {
-      "name": "Introduction to Law",
-      "org": "IIM Kozhikode",
-      "when": "Semester III, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Contract law and remedies for breach, trademarks and intellectual property, and e-commerce law, taught through case presentations.",
-      "link": "",
-      "group": "Business"
     },
     {
       "name": "Excel Skills for Business: Essentials",

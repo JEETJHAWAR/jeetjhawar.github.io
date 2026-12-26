@@ -4,61 +4,20 @@
     {
       "num": "99+ percentile",
       "label": "in CUET, JIPMAT and BMSAT",
-      "modal": "ach-1"
-    },
-    {
-      "num": "2× Best Delegate",
-      "label": "Masters' Summit MUN, 2024 and 2025",
       "modal": "ach-0"
     },
     {
       "num": "1st in chess",
       "label": "Under-20 rapid tournament, 2026",
+      "modal": "ach-1"
+    },
+    {
+      "num": "2× Best Delegate",
+      "label": "Masters' Summit MUN, 2024 and 2025",
       "modal": "ach-2"
     }
   ],
   "achievements": [
-    {
-      "tag": "2× Winner",
-      "title": "Best Delegate, twice",
-      "sub": "Masters' Summit MUN 2024 and 2025 · ₹15,000 prize",
-      "img": "images/real/masters-summit-trophy.jpg",
-      "modal": {
-        "title": "Best Delegate ×2 — Masters' Summit MUN",
-        "meta": [
-          "2× Winner",
-          "Masters' Summit MUN",
-          "2024 & 2025"
-        ],
-        "desc": "Back-to-back Best Delegate at Masters' Summit MUN. First in UNCSW representing Brazil (June 2024), then representing South Africa in UNDP at the summit's third edition (1–3 August 2025, Acropolis Group of Institutions, Indore), which came with a ₹15,000 cash prize. Two different committees and agendas, the same method: deep committee research, evidence-first argumentation and coalition-building that holds up over long sessions.",
-        "metrics": [
-          [
-            "Best Delegate",
-            "UNCSW (Brazil) · Jun 2024"
-          ],
-          [
-            "Best Delegate",
-            "UNDP (South Africa) · Aug 2025"
-          ],
-          [
-            "₹15,000",
-            "cash prize · 2025"
-          ]
-        ],
-        "pills": [
-          "Diplomacy",
-          "Research Depth",
-          "Negotiation",
-          "Consistency"
-        ]
-      },
-      "proof": [
-        "masters-summit-2025-best-delegate",
-        "masters-summit-2025-participation",
-        "masters-summit-2024-best-delegate",
-        "masters-summit-2024-participation"
-      ]
-    },
     {
       "tag": "99+ percentile",
       "title": "99+ percentile in three entrance exams",
@@ -99,13 +58,13 @@
       "sub": "International Chess Day Trophy 2026 · 6 wins in 6",
       "img": "images/real/uicc-chess-medal.jpg",
       "modal": {
-        "title": "Rapid Chess — Strategy Under the Clock",
+        "title": "Rapid chess, 2024 to 2026",
         "meta": [
           "1st · Under-20",
           "Rapid chess",
           "2024–26"
         ],
-        "desc": "1st place in the Under-20 category at the 2nd International Chess Day Trophy Rapid Chess Tournament 2026 (Unite Indore Chess Club with Shri Vaishnav Sports Academy, 19 July 2026), with a perfect 6 points from 6 rounds. A year earlier, at the 2025 edition (20 July 2025): 2nd in Under-19 with 5 from 6. Before that: 10th in Under-18 Boys (13th overall) at the UICC Trophy one-day rapid tournament at Delhi Public School Nipaniya, Indore (8 December 2024), approved by the MP Chess Ad-hoc Committee. Chess is where the analytical habit was built — probabilistic thinking, pattern recognition and calm decisions under time pressure.",
+        "desc": "1st in the Under-20 category at the 2nd International Chess Day Trophy (Unite Indore Chess Club, 19 July 2026), winning all six rounds. The year before I came 2nd in Under-19 with 5 from 6, and in December 2024 I was 10th in Under-18 Boys at the UICC Trophy. Each result was better than the last.",
         "metrics": [
           [
             "1st",
@@ -121,16 +80,55 @@
           ]
         ],
         "pills": [
-          "Strategic Thinking",
-          "Pattern Recognition",
+          "Calculation",
           "Time Pressure",
-          "Probabilistic Thinking"
+          "Pattern Recognition"
         ]
       },
       "proof": [
         "chess-day-trophy-2026-first",
         "chess-day-trophy-2025-second",
         "uicc-trophy-2024-tenth-u18"
+      ]
+    },
+    {
+      "tag": "2× Winner",
+      "title": "Best Delegate, twice",
+      "sub": "Masters' Summit MUN 2024 and 2025 · ₹15,000 prize",
+      "img": "images/real/masters-summit-trophy.jpg",
+      "modal": {
+        "title": "Best Delegate ×2 — Masters' Summit MUN",
+        "meta": [
+          "2× Winner",
+          "Masters' Summit MUN",
+          "2024 & 2025"
+        ],
+        "desc": "Best Delegate at Masters' Summit MUN two years running: representing Brazil in UNCSW in June 2024, then South Africa in UNDP in August 2025, which carried a ₹15,000 prize. Different committees and agendas, and the same preparation: read the source documents, argue from evidence, and build support in the room.",
+        "metrics": [
+          [
+            "Best Delegate",
+            "UNCSW (Brazil) · Jun 2024"
+          ],
+          [
+            "Best Delegate",
+            "UNDP (South Africa) · Aug 2025"
+          ],
+          [
+            "₹15,000",
+            "cash prize · 2025"
+          ]
+        ],
+        "pills": [
+          "Research",
+          "Negotiation",
+          "Public Speaking"
+        ]
+      },
+      "proof": [
+        "masters-summit-2025-best-delegate",
+        "masters-summit-2025-participation",
+        "masters-summit-2024-best-delegate",
+        "masters-summit-2024-participation"
       ]
     },
     {
@@ -145,7 +143,7 @@
           "AIPPM",
           "Oct 2024"
         ],
-        "desc": "Special Mention — the third-highest delegate award — in the AIPPM committee at the MU20 Opportunity Summit 2024 (19–21 October, Indore), billed as Asia's biggest high-school career conference. Contemporary Indian policy and economics, high-pressure committee dynamics, and arguments that had to survive scrutiny. Two months earlier: High Commendation — the second-highest award — representing Sweden in ECOSOC at the Sahodaya Model United Nations 2024. The MUN run began at the Delhi Public School Rau Model United Nations 2024 (5–7 April), representing Iceland in UNHCR.",
+        "desc": "Special Mention, the third-highest delegate award, in the All-India Political Parties Meet at the MU20 Opportunity Summit (Indore, 19–21 October 2024), debating current Indian policy and economics. Two months earlier I received High Commendation, the second-highest award, representing Sweden in ECOSOC at Sahodaya MUN 2024.",
         "metrics": [
           [
             "Special Mention",
@@ -154,17 +152,12 @@
           [
             "High Commendation",
             "ECOSOC · Sahodaya MUN 2024"
-          ],
-          [
-            "Asia's biggest",
-            "high-school career conference"
           ]
         ],
         "pills": [
-          "AIPPM",
           "Policy",
           "Economics",
-          "Committee Diplomacy"
+          "Debate"
         ]
       },
       "proof": [
@@ -188,7 +181,7 @@
           "Spandan 2024",
           "₹3,100 prize"
         ],
-        "desc": "Second position in Spandan 2024's combined QA / GK / Debate category (Toprankers Indore, August 2024), with a ₹3,100 cash prize — a three-discipline gauntlet that tests breadth of general knowledge, buzzer-speed recall and structured argumentation under pressure, all in one sitting.",
+        "desc": "Second place in the combined quiz, general knowledge and debate category at Spandan 2024 (Toprankers Indore, August 2024), with a ₹3,100 prize.",
         "metrics": [
           [
             "₹3,100",
@@ -205,9 +198,8 @@
         ],
         "pills": [
           "General Knowledge",
-          "Quick Thinking",
-          "Debate",
-          "Competition Nerve"
+          "Quiz",
+          "Debate"
         ]
       },
       "proof": [
@@ -216,46 +208,6 @@
     }
   ],
   "courses": [
-    {
-      "name": "Business and Management",
-      "org": "IIM Kozhikode · BMS 101",
-      "when": "Semester I, 2025–26",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "How managers create value: strategy, the core business functions, entrepreneurship and governance, taught through cases and a factory visit.",
-      "link": "",
-      "group": "Business"
-    },
-    {
-      "name": "Creating and Managing Customers",
-      "org": "IIM Kozhikode · BMS 201",
-      "when": "Semester II, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Segmentation, targeting and positioning, consumer behaviour, marketing cases and a capstone project.",
-      "link": "",
-      "group": "Business"
-    },
-    {
-      "name": "Organisational Behaviour",
-      "org": "IIM Kozhikode",
-      "when": "Semester III, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Leadership, culture, power and politics, conflict and change, and diversity and inclusion, through cases such as Southwest Airlines and Yelp.",
-      "link": "",
-      "group": "Business"
-    },
-    {
-      "name": "Introduction to Law",
-      "org": "IIM Kozhikode",
-      "when": "Semester III, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Contract law and remedies for breach, trademarks and intellectual property, and e-commerce law, taught through case presentations.",
-      "link": "",
-      "group": "Business"
-    },
     {
       "name": "Introduction to Accounting and Finance",
       "org": "IIM Kozhikode · BMS 105",
@@ -337,6 +289,46 @@
       "group": "Computing and optimisation"
     },
     {
+      "name": "Business and Management",
+      "org": "IIM Kozhikode · BMS 101",
+      "when": "Semester I, 2025–26",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "How managers create value: strategy, the core business functions, entrepreneurship and governance, taught through cases and a factory visit.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Creating and Managing Customers",
+      "org": "IIM Kozhikode · BMS 201",
+      "when": "Semester II, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Segmentation, targeting and positioning, consumer behaviour, marketing cases and a capstone project.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Organisational Behaviour",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Leadership, culture, power and politics, conflict and change, and diversity and inclusion, through cases such as Southwest Airlines and Yelp.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Introduction to Law",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Contract law and remedies for breach, trademarks and intellectual property, and e-commerce law, taught through case presentations.",
+      "link": "",
+      "group": "Business"
+    },
+    {
       "name": "Excel Skills for Business: Essentials",
       "org": "Macquarie University · Coursera",
       "when": "Jul 2026",
@@ -363,7 +355,17 @@
       "date": "4 Jul – 4 Sep 2026",
       "img": "images/certificates/jarurat-care-hr-internship-2026.jpg",
       "thumb": "images/certificates/thumbs/jarurat-care-hr-internship-2026.jpg",
-      "verify": "https://verifycertificateportal.netlify.app/?id=CERT-151AD6DC"
+      "verify": "https://verifycertificateportal.netlify.app/?id=CERT-151AD6DC",
+      "main": true
+    },
+    {
+      "id": "cbse-class-xii-marksheet-2025",
+      "title": "Class XII (CBSE) marks statement — 95.6%",
+      "issuer": "Central Board of Secondary Education · St. Arnold's School, Indore",
+      "date": "May 2025",
+      "img": "images/certificates/cbse-class-xii-marksheet-2025.jpg",
+      "thumb": "images/certificates/thumbs/cbse-class-xii-marksheet-2025.jpg",
+      "main": true
     },
     {
       "id": "chess-day-trophy-2026-first",
@@ -371,7 +373,8 @@
       "issuer": "2nd International Chess Day Trophy Rapid Chess Tournament 2026 · Unite Indore Chess Club",
       "date": "19 Jul 2026",
       "img": "images/certificates/chess-day-trophy-2026-first.jpg",
-      "thumb": "images/certificates/thumbs/chess-day-trophy-2026-first.jpg"
+      "thumb": "images/certificates/thumbs/chess-day-trophy-2026-first.jpg",
+      "main": true
     },
     {
       "id": "masters-summit-2025-best-delegate",
@@ -379,7 +382,44 @@
       "issuer": "Masters' Summit 2025 (third edition) · Acropolis Group of Institutions, Indore",
       "date": "1–3 Aug 2025",
       "img": "images/certificates/masters-summit-2025-best-delegate.jpg",
-      "thumb": "images/certificates/thumbs/masters-summit-2025-best-delegate.jpg"
+      "thumb": "images/certificates/thumbs/masters-summit-2025-best-delegate.jpg",
+      "main": true
+    },
+    {
+      "id": "masters-summit-2024-best-delegate",
+      "title": "Best Delegate — UNCSW (Brazil)",
+      "issuer": "Masters' Summit 2024–25 · Acropolis Institute, Indore",
+      "date": "27–29 Jun 2024",
+      "img": "images/certificates/masters-summit-2024-best-delegate.jpg",
+      "thumb": "images/certificates/thumbs/masters-summit-2024-best-delegate.jpg",
+      "main": true
+    },
+    {
+      "id": "mu20-2024-special-mention",
+      "title": "Special Mention — AIPPM",
+      "issuer": "MU20 Opportunity Summit 2024 · Indore",
+      "date": "19–21 Oct 2024",
+      "img": "images/certificates/mu20-2024-special-mention.jpg",
+      "thumb": "images/certificates/thumbs/mu20-2024-special-mention.jpg",
+      "main": true
+    },
+    {
+      "id": "sahodaya-mun-2024-high-commendation",
+      "title": "High Commendation — ECOSOC (Sweden)",
+      "issuer": "Sahodaya Model United Nations 2024 · Symbiosis University of Applied Sciences",
+      "date": "17–18 Aug 2024",
+      "img": "images/certificates/sahodaya-mun-2024-high-commendation.jpg",
+      "thumb": "images/certificates/thumbs/sahodaya-mun-2024-high-commendation.jpg",
+      "main": true
+    },
+    {
+      "id": "spandan-2024-second-position",
+      "title": "Second position — QA / GK / Debate",
+      "issuer": "Spandan 2024 · Toprankers Indore",
+      "date": "24–25 Aug 2024",
+      "img": "images/certificates/spandan-2024-second-position.jpg",
+      "thumb": "images/certificates/thumbs/spandan-2024-second-position.jpg",
+      "main": true
     },
     {
       "id": "masters-summit-2025-participation",
@@ -390,28 +430,12 @@
       "thumb": "images/certificates/thumbs/masters-summit-2025-participation.jpg"
     },
     {
-      "id": "masters-summit-2024-best-delegate",
-      "title": "Best Delegate — UNCSW (Brazil)",
-      "issuer": "Masters' Summit 2024–25 · Acropolis Institute, Indore",
-      "date": "27–29 Jun 2024",
-      "img": "images/certificates/masters-summit-2024-best-delegate.jpg",
-      "thumb": "images/certificates/thumbs/masters-summit-2024-best-delegate.jpg"
-    },
-    {
       "id": "masters-summit-2024-participation",
       "title": "Delegate of Brazil — UNCSW (participation)",
       "issuer": "Masters' Summit 2024–25 · Acropolis Institute, Indore",
       "date": "27–29 Jun 2024",
       "img": "images/certificates/masters-summit-2024-participation.jpg",
       "thumb": "images/certificates/thumbs/masters-summit-2024-participation.jpg"
-    },
-    {
-      "id": "mu20-2024-special-mention",
-      "title": "Special Mention — AIPPM",
-      "issuer": "MU20 Opportunity Summit 2024 · Indore",
-      "date": "19–21 Oct 2024",
-      "img": "images/certificates/mu20-2024-special-mention.jpg",
-      "thumb": "images/certificates/thumbs/mu20-2024-special-mention.jpg"
     },
     {
       "id": "mu20-2024-participation",
@@ -422,28 +446,12 @@
       "thumb": "images/certificates/thumbs/mu20-2024-participation.jpg"
     },
     {
-      "id": "sahodaya-mun-2024-high-commendation",
-      "title": "High Commendation — ECOSOC (Sweden)",
-      "issuer": "Sahodaya Model United Nations 2024 · Symbiosis University of Applied Sciences",
-      "date": "17–18 Aug 2024",
-      "img": "images/certificates/sahodaya-mun-2024-high-commendation.jpg",
-      "thumb": "images/certificates/thumbs/sahodaya-mun-2024-high-commendation.jpg"
-    },
-    {
       "id": "sahodaya-mun-2024-participation",
       "title": "Delegate of Sweden — ECOSOC (participation)",
       "issuer": "Sahodaya Model United Nations 2024 · Symbiosis University of Applied Sciences",
       "date": "17–18 Aug 2024",
       "img": "images/certificates/sahodaya-mun-2024-participation.jpg",
       "thumb": "images/certificates/thumbs/sahodaya-mun-2024-participation.jpg"
-    },
-    {
-      "id": "spandan-2024-second-position",
-      "title": "Second position — QA / GK / Debate",
-      "issuer": "Spandan 2024 · Toprankers Indore",
-      "date": "24–25 Aug 2024",
-      "img": "images/certificates/spandan-2024-second-position.jpg",
-      "thumb": "images/certificates/thumbs/spandan-2024-second-position.jpg"
     },
     {
       "id": "chess-day-trophy-2025-second",
@@ -540,14 +548,6 @@
       "date": "30 Aug 2024",
       "img": "images/certificates/siy-career-fair-2024.jpg",
       "thumb": "images/certificates/thumbs/siy-career-fair-2024.jpg"
-    },
-    {
-      "id": "cbse-class-xii-marksheet-2025",
-      "title": "Class XII (CBSE) marks statement — 95.6%",
-      "issuer": "Central Board of Secondary Education · St. Arnold's School, Indore",
-      "date": "May 2025",
-      "img": "images/certificates/cbse-class-xii-marksheet-2025.jpg",
-      "thumb": "images/certificates/thumbs/cbse-class-xii-marksheet-2025.jpg"
     },
     {
       "id": "class-xi-report-card-2023-24",

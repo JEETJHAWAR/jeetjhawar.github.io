@@ -4,18 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Jeet Jhawar | BMS student at IIM Kozhikode</title>
-<meta name="description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Projects, experience and coursework. Open to internships in AI and automation, operations, finance and marketing.">
+<meta name="description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Data analysis, projects and coursework. Looking for internships in finance and quantitative analysis.">
 <link rel="canonical" href="https://jeetjhawar.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jeetjhawar.github.io/">
 <meta property="og:title" content="Jeet Jhawar | BMS student at IIM Kozhikode">
-<meta property="og:description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Projects, experience and coursework. Open to internships in AI and automation, operations, finance and marketing.">
+<meta property="og:description" content="Jeet Jhawar, BMS (Honours) student at IIM Kozhikode. Data analysis, projects and coursework. Looking for internships in finance and quantitative analysis.">
 <meta property="og:image" content="https://jeetjhawar.github.io/images/share-card.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#070a12">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jeet Jhawar", "url": "https://jeetjhawar.github.io/", "email": "mailto:jeetjhawar700@gmail.com", "affiliation": {"@type": "CollegeOrUniversity", "name": "Indian Institute of Management Kozhikode"}, "sameAs": ["https://linkedin.com/in/jeetjhawar", "https://github.com/JEETJHAWAR", "https://www.instagram.com/jeetjhawar_/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Jeet Jhawar", "url": "https://jeetjhawar.github.io/", "email": "mailto:bms25jeet@iimk.ac.in", "affiliation": {"@type": "CollegeOrUniversity", "name": "Indian Institute of Management Kozhikode"}, "sameAs": ["https://linkedin.com/in/jeetjhawar", "https://github.com/JEETJHAWAR", "https://www.instagram.com/jeetjhawar_/"]}</script>
 <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0a'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='30' fill='white' text-anchor='middle'%3EJJ%3C/text%3E%3C/svg%3E">
 <link rel="preload" as="image" href="images/hero-starfield-v2.jpg">
@@ -225,11 +225,11 @@
   .poster-sub { margin-top: 4px; font-size: 0.84rem; line-height: 1.45; color: var(--grey-2); }
 
   /* ───────────────────────── EDUCATION, COURSES, SKILLS ───────────────────────── */
-  .edu-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 0 var(--pad); }
-  .edu { cursor: pointer; }
+  .edu-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px; padding: 0 var(--pad); }
+  .edu { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 24px; align-items: start; cursor: pointer; }
   .edu img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); transition: border-color 0.25s; }
   .edu:hover img, .edu:focus-visible img { border-color: var(--c-magenta); }
-  .edu h3 { margin: 16px 0 5px; font-size: 1.2rem; font-weight: 750; color: var(--white); }
+  .edu h3 { margin: 0 0 7px; font-size: 1.2rem; font-weight: 750; color: var(--white); }
   .edu p { font-size: 0.94rem; line-height: 1.55; color: var(--grey-2); }
   .course-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 44px; padding: 0 var(--pad); }
   .course-col h3 { padding-bottom: 14px; border-bottom: 2px solid rgba(125,211,252,0.55); font-size: 1.2rem; font-weight: 750; color: var(--white); }
@@ -383,6 +383,8 @@
   .cert-title { font-size: 0.84rem; font-weight: 600; color: var(--white); line-height: 1.3; }
   .cert-card > a:first-child { display: block; color: inherit; text-decoration: none; }
   .cert-verify { display: inline-block; margin: 0 13px 13px; font-size: 0.8rem; font-weight: 600; color: var(--c-magenta); text-underline-offset: 3px; }
+  .cert-card[hidden] { display: none; }
+  .cert-all { padding: 0; border: 0; background: none; font: inherit; color: var(--c-magenta); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
   .cert-sub { margin-top: 4px; font-size: 0.72rem; color: var(--grey-2); line-height: 1.4; }
 
 
@@ -424,6 +426,7 @@
     .skill span { grid-column: 2; }
     .exp img { display: none; }
     .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .edu-grid { grid-template-columns: 1fr; }
     #achScroll { display: flex; }
     .card-ranked { flex: 0 0 250px; }
     .rank-num { font-size: 10rem; }
@@ -449,7 +452,9 @@
     .small-work { grid-template-columns: 1fr; gap: 10px; }
     .srow { grid-template-columns: 1fr auto; gap: 4px 12px; }
     .srow p { grid-column: 1 / -1; order: 3; }
-    .edu-grid { gap: 30px; }
+    .edu-grid { gap: 28px; }
+    .edu { grid-template-columns: 112px minmax(0, 1fr); gap: 16px; }
+    .edu img { aspect-ratio: 1; }
     .course-card p { display: none; }
     .row-arrow { display: none; }
     .foot-line span { flex-basis: 100%; }
@@ -491,13 +496,13 @@
       <div class="hero-row">
       <p class="hero-role">BMS (Honours) student<br>at IIM Kozhikode</p>
       <div>
-      <p class="hero-desc">I like building small, useful things and running the operations around them. Looking for internships in AI and automation, operations, finance or marketing.</p>
+      <p class="hero-desc">I like working with numbers: testing what the data really says, keeping budgets honest, and writing small tools that save time. Looking for internships in finance and quantitative analysis, and open to AI and automation.</p>
       <div class="hero-actions">
         <a class="btn-play" href="assets/Jeet_Jhawar_Resume.pdf" download>
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 16l-6-6h4V2h4v8h4l-6 6zm-8 2h16v4H4v-4z"/></svg>
           Download resume
         </a>
-        <a class="btn-info" href="mailto:jeetjhawar700@gmail.com">
+        <a class="btn-info" href="mailto:bms25jeet@iimk.ac.in">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
           Email me
         </a>
@@ -529,42 +534,32 @@
       </div>
     </div>
 
+    <div class="wcard half reveal" data-modal="retail" tabindex="0" role="button" aria-label="Retail sales analysis">
+      <div class="w-shot"><img src="images/work/retail-weekday.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="w-body">
+        <div class="w-meta">Python, pandas, SciPy · 2026</div>
+        <h3>Retail sales analysis</h3>
+        <p>1,000 supermarket invoices, with a statistical test behind every claim. Most patterns that looked real did not survive the test.</p>
+        <span class="w-more">See the findings</span>
+      </div>
+    </div>
+
     <div class="wcard half reveal" data-modal="blindbluff" tabindex="0" role="button" aria-label="Blind Bluff online store">
       <div class="w-shot"><img src="images/work/blindbluff-store.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="w-body">
         <div class="w-meta">Own venture · orders paused</div>
         <h3>Blind Bluff online store</h3>
-        <p>A small games brand I started, and the store I built for it: Razorpay payments, Shiprocket shipping and an admin panel.</p>
+        <p>The store I built for a small games brand I started: Razorpay payments, Shiprocket shipping and an admin panel.</p>
         <span class="w-more">See the store</span>
       </div>
     </div>
 
-    <div class="wcard reveal" data-modal="growth-tools" tabindex="0" role="button" aria-label="Sales and marketing">
-      <div class="w-shot"><img src="images/real/nextgenix-strategy-cover.jpg" style="object-position: left" alt="" loading="lazy" decoding="async"></div>
-      <div class="w-body">
-        <div class="w-meta">NextGenix · Jul – Sep 2026</div>
-        <h3>Sales and marketing</h3>
-        <p>Managed the sales team, ran marketing, and built the tools that found the leads.</p>
-        <span class="w-more">What I did</span>
-      </div>
-    </div>
-
-    <div class="wcard reveal" data-modal="game-night" tabindex="0" role="button" aria-label="Induction-week games">
-      <div class="w-shot"><img src="images/film/gn-2.jpg" alt="" loading="lazy" decoding="async"></div>
-      <div class="w-body">
-        <div class="w-meta">Induction week · 2026</div>
-        <h3>Induction-week games</h3>
-        <p>An escape room, a murder mystery and a live quiz, all running in the browser.</p>
-        <span class="w-more">See the games</span>
-      </div>
-    </div>
-
-    <div class="wcard reveal" data-modal="automation" tabindex="0" role="button" aria-label="Small automations">
-      <div class="w-shot"><img src="images/real/lead-scraper-code.jpg" alt="" loading="lazy" decoding="async"></div>
+    <div class="wcard half reveal" data-modal="automation" tabindex="0" role="button" aria-label="Lead finder and small automations">
+      <div class="w-shot"><img src="images/work/lead-scraper.jpg" style="object-position: left top" alt="" loading="lazy" decoding="async"></div>
       <div class="w-body">
         <div class="w-meta">Python · 2026</div>
-        <h3>Small automations</h3>
-        <p>Interview confirmations over WhatsApp, weather alerts for 200+ cities, and searchable council records.</p>
+        <h3>Lead finder and small automations</h3>
+        <p>Scripts that find and rank sales leads, confirm interviews over WhatsApp, and send weather alerts for 200+ cities.</p>
         <span class="w-more">See the tools</span>
       </div>
     </div>
@@ -578,8 +573,8 @@
       <div class="srow" data-modal="readable" tabindex="0" role="button">
         <b>Readable</b><p>A free tool that shows which sentences are hard to read, and how to fix them.</p><span>Oct 2026</span>
       </div>
-      <div class="srow" data-modal="retail" tabindex="0" role="button">
-        <b>Retail sales analysis</b><p>What 1,000 supermarket invoices say about when people shop.</p><span>2026</span>
+      <div class="srow" data-modal="game-night" tabindex="0" role="button">
+        <b>Induction-week games</b><p>An escape room, a murder mystery and a live quiz, played in the browser.</p><span>2026</span>
       </div>
     </div>
   </div>
@@ -596,7 +591,7 @@
       <div>
         <h3>Council Member</h3>
         <div class="exp-org">Students' Council, IIM Kozhikode</div>
-      </div>        <p>Event logistics, budgets and sponsor outreach, including the sponsorship plan for Kaivalya, the first annual BMS fest (February 2027).</p>
+      </div>        <p>Event budgets against actual spend, sponsor outreach and logistics, including the sponsorship plan for Kaivalya, the first annual BMS fest (February 2027).</p>
       <img src="images/real/iimk-rangeela-crowd.jpg" alt="" loading="lazy" decoding="async">
     </div>
 
@@ -605,7 +600,7 @@
       <div>
         <h3>Own Venture</h3>
         <div class="exp-org">Blind Bluff</div>
-      </div>        <p>Started a small games brand in Kochi and built its whole online store. Three card games are listed and murder mysteries are in production; orders are paused for now.</p>
+      </div>        <p>A small games brand I started in Kochi. Three card games are listed and murder mysteries are in production; orders are paused for now.</p>
       <img src="images/film/bb-2.jpg" alt="" loading="lazy" decoding="async">
     </div>
 
@@ -653,7 +648,7 @@
 <section class="row-section" id="certificates" hidden>
   <div class="row-head reveal">
     <h2 class="row-title">Certificates and marksheets</h2>
-    <p class="row-kicker">Scanned originals with personal details masked. <a href="assets/Jeet_Jhawar_Certificates.pdf" target="_blank" rel="noopener">Open them all as one PDF</a>.</p>
+    <p class="row-kicker">The main ones, with personal details masked. <button class="cert-all" id="certAll" type="button">Show all</button> or <a href="assets/Jeet_Jhawar_Certificates.pdf" target="_blank" rel="noopener">open the PDF</a>.</p>
   </div>
   <div class="row-wrap">
     <button class="row-arrow left" aria-label="Scroll left">‹</button>
@@ -670,18 +665,13 @@
   <div class="edu-grid">
     <div class="edu reveal" data-modal="iimk" tabindex="0" role="button">
       <img src="images/iimk-main.jpg" alt="IIM Kozhikode campus" loading="lazy" decoding="async">
-      <h3>IIM Kozhikode</h3>
-      <p>BMS (Honours), 2025 – 2029. Kochi campus.</p>
+      <div><h3>IIM Kozhikode</h3>
+      <p>BMS (Honours), 2025 – 2029. I study at the Kochi campus; the photo is the main campus. Council member, and silver in badminton at the Inter-IPM meet.</p></div>
     </div>
     <div class="edu reveal" data-modal="school" tabindex="0" role="button">
       <img src="images/school.jpg" alt="St. Arnold's School" loading="lazy" decoding="async">
-      <h3>St. Arnold's School, Indore</h3>
-      <p>CBSE. 95.6% in Class XII and 96% in Class X. Head Boy, 2024–25.</p>
-    </div>
-    <div class="edu reveal" data-modal="campuslife" tabindex="0" role="button">
-      <img src="images/real/iimk-rangeela-stage.jpg" alt="Students performing at IIMK Rangtaal" loading="lazy" decoding="async">
-      <h3>Life on campus</h3>
-      <p>Council work, campus events, and a badminton silver at the Inter-IPM meet.</p>
+      <div><h3>St. Arnold's School, Indore</h3>
+      <p>CBSE. 95.6% in Class XII (commerce) and 96% in Class X. Head Boy, 2024–25.</p></div>
     </div>
   </div>
 </section>
@@ -702,26 +692,26 @@
     <p class="row-kicker">What I work with, and where I used it.</p>
   </div>
   <div class="skill-list">
-    <div class="skill reveal"><h3>Web &amp; Apps</h3><p>AI-assisted development with Claude Code, Next.js, React, Supabase, Firebase, Razorpay and Shiprocket integration</p><span>Council platform, store, Readable</span></div>
+    <div class="skill reveal"><h3>Data &amp; Finance</h3><p>Python with pandas and SciPy, hypothesis testing, Excel and Sheets (pivot tables, XLOOKUP), linear programming, budgeting and P&amp;L tracking</p><span>Retail analysis, event P&amp;L, coursework</span></div>
     <div class="skill reveal"><h3>Automation</h3><p>Python with Selenium, BeautifulSoup and REST APIs, WhatsApp confirmations and alerts, lead scraping and enrichment</p><span>NextGenix, Jarurat Care</span></div>
-    <div class="skill reveal"><h3>Data &amp; Finance</h3><p>Excel and Sheets (pivot tables, XLOOKUP), pandas, SciPy, hypothesis testing, budgeting and P&amp;L tracking</p><span>Retail analysis, event P&amp;L</span></div>
-    <div class="skill reveal"><h3>Sales &amp; Marketing</h3><p>Sales team management, client relationships and campaigns, B2B outreach and pipeline tracking</p><span>NextGenix, council sponsors</span></div>
+    <div class="skill reveal"><h3>Web &amp; Apps</h3><p>AI-assisted development with Claude Code, Next.js, React, Supabase, Firebase, Razorpay and Shiprocket integration</p><span>Council platform, store, Readable</span></div>
     <div class="skill reveal"><h3>Operations</h3><p>End-to-end event management, vendors, budgets and run-of-show, hiring coordination and scheduling</p><span>SEQUEL 26, campus events</span></div>
+    <div class="skill reveal"><h3>Sales &amp; Marketing</h3><p>Sales team management, client relationships and campaigns, B2B outreach and pipeline tracking</p><span>NextGenix, council sponsors</span></div>
     <div class="skill reveal"><h3>Communication</h3><p>Public speaking, debate and negotiation, reporting to leadership and faculty, video editing in DaVinci Resolve</p><span>MUN, Head Boy</span></div>
   </div>
 </section>
 
 <!-- ═════════════ CONTACT ═════════════ -->
 <section id="contact">
-  <h2 class="reveal">Let's build something</h2>
+  <h2 class="reveal">Get in touch</h2>
   <p class="contact-copy reveal">
-    Open to internships in AI and automation, strategy and operations, finance, and marketing.
+    Looking for internships in finance and quantitative analysis, and open to AI and automation.
     Available remotely now, and on-site in summer 2027.
   </p>
   <div class="contact-row reveal">
-    <a class="contact-chip" href="mailto:jeetjhawar700@gmail.com">
+    <a class="contact-chip" href="mailto:bms25jeet@iimk.ac.in">
       <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-      jeetjhawar700@gmail.com
+      bms25jeet@iimk.ac.in
     </a>
     <a class="contact-chip" href="https://linkedin.com/in/jeetjhawar" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
@@ -781,37 +771,29 @@ const MODALS = {
   'blindbluff': {"img": "images/work/blindbluff-store.jpg", "title": "Blind Bluff", "meta": ["<span class=\"match\">Live demo</span>", "Own venture", "Kochi", "2026 – Present"], "desc": "A small party-games brand I started in 2026, and the online store I built for it from scratch. Checkout runs on Razorpay, which went live in August 2026; paid orders go straight to Shiprocket and tracking comes back on its own; an admin panel covers orders, refunds, discount codes and the newsletter. Three card games are listed and the first murder mysteries are in production. Orders are paused right now, so the store is open to browse as a demo. Still early, with a lot left to build.", "metrics": [["3 card games", "in the catalogue"], ["Razorpay + Shiprocket", "payments and shipping, connected"], ["Paused", "browse it as a demo; not taking orders"]], "pills": ["E-commerce", "Payments", "Product Development", "Brand Building"], "link": ["https://www.blindbluff.com", "Browse the store"]},
   'readable': {"img": "images/work/readable.jpg", "title": "Readable", "meta": ["<span class=\"match\">Live</span>", "Free web tool", "JavaScript", "Oct 2026"], "desc": "Paste any text and Readable scores it, grades it A to F, and highlights up to five sentences that are genuinely hard to read, each with a specific fix: where to split it, which passive to turn around, which word has a simpler twin. It knows everyday Indian English, ignores names, links and numbers, and runs entirely in the browser, so nothing you paste is uploaded.", "metrics": [["6 formulas", "blended into one score"], ["203 tests", "on the scoring engine"], ["0 uploads", "your text stays on your device"]], "pills": ["JavaScript", "Text Analysis", "Claude Code", "UI Design"], "link": ["readability/", "Try it"]},
   'growth-tools': {"img": "images/real/nextgenix-strategy-cover.jpg", "title": "Sales & Marketing — NextGenix", "meta": ["<span class=\"match\">Senior Marketing Manager</span>", "Website & app development firm", "Jul – Sep 2026"], "desc": "Ran sales and marketing at NextGenix, a website and app development firm, working directly with the CEO. That meant managing the sales team day to day, handling client relationships, and planning social media and campaigns. The team needed better leads, so I built the tools to find them: a lead-enrichment pipeline, a Google Maps scraper and a contact database of 76 colleges.", "metrics": [["Sales team", "managed day to day"], ["76 colleges", "in a contact database I built"], ["3 tools", "pipeline, scraper and database"]], "pills": ["Sales Management", "Marketing", "Client Relationships", "Python"]},
-  'retail': {"img": "images/film/ra-1.jpg", "title": "Retail Sales Analytics", "meta": ["<span class=\"match\">Data analysis</span>", "Python · pandas · seaborn · SciPy", "2026"], "desc": "An end-to-end exploratory analysis of 1,000 supermarket invoices across three branches (January–March 2019): revenue mix by branch and product line, hourly and weekday demand, customer ratings, and a Welch t-test on member versus non-member baskets, closing with recommendations. The findings are specific: a lunchtime bump, a dead 4–5 pm and 7 pm as the money hour; the best weekday out-earning the worst by 48%; and no significant difference in basket size between members and non-members (p = 0.53).", "metrics": [["1,000", "invoices across 3 branches"], ["+48%", "best weekday vs worst"], ["p = 0.53", "membership doesn't lift basket size"]], "pills": ["pandas", "seaborn", "Hypothesis Testing", "Retail Analytics"], "link": ["https://github.com/JEETJHAWAR/retail-sales-analytics", "View the code on GitHub"]},
-  'game-night': {"img": "images/film/gn-1.jpg", "title": "Induction-Week Browser Games", "meta": ["<span class=\"match\">Live event</span>", "Built & shipped", "IIM Kozhikode", "2026"], "desc": "Built browser games for induction week and ran them on real players — an escape room, a murder mystery and a live quiz that held 100 players at once. Writing the puzzles was half the job; the other half was engineering for the worst case: simultaneous players, one shot at a first impression, no restarts. Everything shipped in the browser — HTML/JS up front, and a game night that actually worked.", "metrics": [["100 players", "live in one quiz session"], ["3 games", "escape room · murder mystery · quiz"], ["Zero installs", "everything ran in the browser"]], "pills": ["HTML/JS", "Game Design", "Live Events", "Shipping Under Deadline"]},
-  'automation': {"img": "images/real/lead-scraper-code.jpg", "title": "Automation, Shipped", "meta": ["<span class=\"match\">In use</span>", "Python · Selenium · Firebase · React", "Built solo & in small teams", "2026"], "desc": "A running collection of small tools that remove real work. Python/Selenium WhatsApp automation that sends interview confirmations at Jarurat Care. A weather-alert system monitoring 200+ Indian cities and broadcasting over WhatsApp — built with a team of three. A Firebase/React app that keeps Student Council meeting records searchable instead of scattered. None of it is a demo; each one replaced a manual process someone was doing by hand.", "metrics": [["200+ cities", "monitored by the weather-alert bot"], ["3 tools", "in production, replacing manual work"], ["Team of 3", "on the weather-alert build"]], "pills": ["Python", "Selenium", "Firebase & React", "Process Automation"]},
+  'retail': {"img": "images/work/retail-weekday-wide.jpg", "title": "Retail Sales Analysis", "meta": ["<span class=\"match\">Data analysis</span>", "Python · pandas · seaborn · SciPy", "2026"], "desc": "An analysis of 1,000 supermarket invoices from a public dataset: three branches, six product lines, January to March 2019. The raw totals say Saturday beats Monday by 48%, but the quarter had 13 Saturdays and 12 Mondays. Per trading day it is 37%, and a gap that size turns up in 14% of random reshuffles, so I treat it as a hint for staffing, not a proven effect. Members spend 3% more per visit, which is also within noise (p = 0.53). The code, charts and limits are all on GitHub.", "metrics": [["37%, not 48%", "Saturday over Monday, per trading day"], ["p = 0.53", "no measurable lift from membership"], ["−7% to +13%", "95% interval for that lift"]], "pills": ["pandas", "SciPy", "Hypothesis Testing", "Confidence Intervals"], "link": ["https://github.com/JEETJHAWAR/retail-sales-analytics", "View the code on GitHub"]},
+  'game-night': {"img": "images/film/gn-1.jpg", "title": "Induction-Week Browser Games", "meta": ["<span class=\"match\">Live event</span>", "Built with HTML and JavaScript", "IIM Kozhikode", "2026"], "desc": "Three browser games for induction week: an escape room, a murder mystery and a live quiz that held 100 players at once. Players joined together in one live session, so it had to work the first time, with nothing to install.", "metrics": [["100 players", "live in one quiz session"], ["3 games", "escape room · murder mystery · quiz"], ["Zero installs", "everything ran in the browser"]], "pills": ["HTML/JS", "Game Design", "Live Events", "Real-time Quiz"]},
+  'automation': {"img": "images/work/lead-scraper.jpg", "title": "Lead finder and small automations", "meta": ["<span class=\"match\">Python</span>", "Selenium · Firebase · React", "2026"], "desc": "Small Python tools, each written to replace a job someone was doing by hand. A Google Maps script for NextGenix that collects businesses and ranks them as leads, for example those without a website. A WhatsApp script that sent interview confirmations during my internship at Jarurat Care. A weather-alert system for 200+ Indian cities, built in a team of three. And a Firebase and React app that keeps the Students' Council's meeting records searchable.", "metrics": [["Lead finder", "collects and ranks businesses from Maps"], ["200+ cities", "covered by the weather alerts"], ["Team of 3", "on the weather-alert build"]], "pills": ["Python", "Selenium", "Firebase & React", "Process Automation"]},
   'care': {"img": "images/real/jarurat-strategy-cover.jpg", "title": "HR Intern — Jarurat Care Foundation", "meta": ["<span class=\"match\">Internship</span>", "Healthcare NGO — cancer care", "4 Jul – 4 Sep 2026"], "desc": "Two months of HR operations at an NGO supporting cancer patients and caregivers across India: candidate coordination, interview scheduling and confirmations. Sending confirmations by hand was slow and repetitive, so I automated it with a Python/Selenium script that messages candidates on WhatsApp.", "metrics": [["210 hours", "over two months"], ["End-to-end", "candidate coordination and scheduling"], ["Automated", "confirmations with Python/Selenium"]], "pills": ["HR Operations", "Candidate Experience", "WhatsApp Automation", "Social Impact"], "link": ["https://verifycertificateportal.netlify.app/?id=CERT-151AD6DC", "Verify the certificate"], "proof": ["jarurat-care-hr-internship-2026"]},
-  'sequel': {"img": "images/work/sequel-tickets.jpg", "title": "SEQUEL 26 — Freshers' Night", "meta": ["<span class=\"match\">Overall lead</span>", "IIM Kozhikode · Kochi campus", "Sep 2026"], "desc": "Led SEQUEL 26 — the night BMS-01 hosted the incoming BMS-02 batch — at the head of a six-person core team, from venue and vendors to run-of-show. Built the ticketing too: a registration site with UPI payment checks, QR-coded passes and an admin dashboard that sold 150+ passes and ₹1.67 lakh in tickets. Designed the night's games — a treasure hunt, The Last Five and a freshers' puzzle round — and closed the books fast: all 27 payments tracked into a full P&L, receipts attached, within two days of the event.", "metrics": [["₹1.67 lakh", "in ticket sales"], ["150+ passes", "sold across both BMS batches"], ["2 days", "from event night to a full P&L"]], "pills": ["Event Leadership", "Budgeting & P&L", "Ticketing Tech", "Game Design"], "link": ["https://jeetjhawar.github.io/sequel26/", "See the ticketing site"]},
+  'sequel': {"img": "images/work/sequel-tickets.jpg", "title": "SEQUEL 26 — Freshers' Night", "meta": ["<span class=\"match\">Overall lead</span>", "IIM Kozhikode · Kochi campus", "Sep 2026"], "desc": "Freshers' night for the second BMS batch, hosted by ours. I led a core team of six, from venue and vendors to the running order. I also built the registration site, with UPI payment checks, QR passes and an admin dashboard. All 27 payments were tracked with receipts, and the full P&L was ready within two days.", "metrics": [["₹1.67 lakh", "in ticket sales"], ["150+ passes", "sold across both BMS batches"], ["2 days", "from event night to a full P&L"]], "pills": ["Event Leadership", "Budgeting & P&L", "Ticketing Tech", "Game Design"], "link": ["https://jeetjhawar.github.io/sequel26/", "See the ticketing site"]},
   'pipeline': {"img": "images/real/iimk-rangeela-crowd.jpg", "title": "Council operations: sponsors, budgets, events", "meta": ["<span class=\"match\">Council Member</span>", "IIM Kozhikode", "Jan 2026 – Present"], "desc": "The day-to-day side of the council. I keep a sponsor pipeline of 100+ B2B contacts, tracked from cold to converted with response rates and follow-ups, and built the sponsorship plan for Kaivalya, the first annual BMS fest (12–14 February 2027): a tracker of 64 target organisations and an outreach playbook. For campus events I track budget against actual spend and turnout, and write it up for council leadership. I also designed and ran a 12-player Swiss-system chess tournament, pairings and tiebreaks included.", "metrics": [["100+", "sponsor contacts tracked"], ["64", "organisations in the Kaivalya tracker"], ["Budget vs actual", "reported after each event"]], "pills": ["Outreach", "Budgeting & P&L", "Excel / Google Sheets", "Event Management"]},
   'headboy': {"img": "images/real/masters-summit-delegation.jpg", "title": "Head Boy — St. Arnold's School, Indore", "meta": ["<span class=\"match\">Head Boy</span>", "Students' Council", "2024 – 25"], "desc": "Led the student council of a 1,000+ student school: the link between students, faculty and administration, with a say in event budgets and planning. I also ran the shortlisting for the school's MUN delegation alongside teachers, scoring 100+ applicants on research quality, communication and past MUN performance, and selecting the top 20.", "metrics": [["1,000+", "students represented"], ["100+ → 20", "MUN delegates, picked by rubric"], ["Event budgets", "planned with faculty"]], "pills": ["Leadership", "Budgeting", "Structured Selection", "Stakeholder Communication"], "proof": ["head-boy-students-council-2024-25"]},
   iimk: {
-    img: 'images/iimk-aerial.jpg',
+    img: 'images/iimk-main.jpg',
     title: 'IIM Kozhikode',
-    meta: ['<span class="match">BMS (Honours)</span>', '2025 – 2029', 'Kerala, India'],
-    desc: "Enrolled in the BMS (Honours) programme at the Indian Institute of Management Kozhikode — one of India's premier management institutions, set in the hills of Kerala. Active as a Council Member managing sponsor outreach and event analytics, silver medallist at the Inter-IPM College Badminton Tournament, and building a data toolkit: Excel, Sheets and Python.",
-    metrics: [['BMS (Honours)', 'Class of 2029'], ['Council Member', 'sponsorships & analytics'], ['🏸 Silver', 'Inter-IPM Badminton']],
-    pills: ['Management', 'Analytics', 'Council', 'Campus Life']
+    meta: ['<span class="match">BMS (Honours)</span>', '2025 – 2029', 'Kochi campus'],
+    desc: "A four-year management degree. My coursework so far covers accounting, economics, mathematical optimisation, data analysis with Python, and business law. Outside class I am on the Students' Council, and won silver in badminton at the Inter-IPM meet. The photo shows the main campus in Kozhikode; my batch studies in Kochi.",
+    metrics: [['BMS (Honours)', 'Class of 2029'], ['Council Member', 'budgets, sponsors and events'], ['Silver', 'Inter-IPM badminton']],
+    pills: ['Finance', 'Quantitative Methods', 'Management']
   },
   school: {
     img: 'images/school.jpg',
     title: "St. Arnold's School, Indore",
     meta: ['<span class="match">Head Boy 2024–25</span>', 'Class XII: 95.6%', 'Class X: 96%'],
-    desc: "Where the story began. CBSE schooling with 95.6% in Class XII and 96% in Class X (best five) — alongside the Head Boy office, MUN delegation building, competition wins in debate, elocution, quiz and research, 2nd place in Under-19 rapid chess, 2nd in the 4×100 m relay, and NCC: the Combined Annual Training Camp and a Certificate 'A' passed with an A grade. A schooling defined by showing up for both the scoreboard and the community.",
+    desc: "Commerce stream, CBSE. I scored 95.6% in Class XII and 96% in Class X (best five subjects). I was Head Boy in my final year, came 1st in English elocution, ran in the 4×100 m relay team that placed 2nd, and passed the NCC 'A' certificate with an A grade.",
     metrics: [['95.6%', 'Class XII (CBSE) 2025'], ['96%', 'Class X (CBSE) 2023 · best five'], ['Head Boy', '2024–25']],
-    pills: ['CBSE', 'Head Boy', 'MUN', 'Chess', 'Debate', 'NCC'],
-    proof: ['cbse-class-xii-marksheet-2025', 'class-xi-report-card-2023-24', 'cbse-class-x-marksheet-2023', 'head-boy-students-council-2024-25', 'english-elocution-2023-24-first', 'relay-4x100m-2023-24-second', 'ncc-a-certificate-2023', 'siy-career-fair-2024']
-  },
-  campuslife: {
-    img: 'images/iimk-garden.jpg',
-    title: 'Life on Campus',
-    meta: ['<span class="match">Council Member</span>', 'IIM Kozhikode', 'Beyond the classroom'],
-    desc: "The day-to-day behind the degree. Council work means real operations — chasing sponsor replies before breakfast, reconciling event budgets at midnight, and keeping trackers clean between lectures. Add inter-IPM sport (silver at the College Badminton Tournament), chess with friends, and a campus in the Kerala hills that makes even deadline weeks feel cinematic.",
-    metrics: [['🏸 Silver', 'Inter-IPM College Badminton'], ['Council ops', 'sponsorships, budgets, events'], ['Kerala hills', "God's Own Campus life"]],
-    pills: ['Campus Life', 'Badminton', 'Council Ops', 'Community']
+    pills: ['CBSE', 'Commerce', 'Head Boy', 'NCC'],
+    proof: ['cbse-class-xii-marksheet-2025', 'cbse-class-x-marksheet-2023', 'head-boy-students-council-2024-25', 'english-elocution-2023-24-first', 'relay-4x100m-2023-24-second', 'ncc-a-certificate-2023']
   },
 };
 
@@ -940,14 +922,24 @@ document.addEventListener('keydown', e => {
       certs.forEach(c => { CERTS[c.id] = c; });
       const cs = document.getElementById('certScroll');
       if (cs && certs.length) {
+        const anyMain = certs.some(c => c.main);
         cs.innerHTML = certs.map(c =>
-          '<div class="cert-card"><a href="' + esc(c.img) + '" target="_blank" rel="noopener">' +
+          '<div class="cert-card"' + (anyMain && !c.main ? ' hidden' : '') + '><a href="' + esc(c.img) + '" target="_blank" rel="noopener">' +
           '<img src="' + esc(c.thumb) + '" alt="' + esc(c.title) + ' — certificate" loading="lazy" decoding="async">' +
           '<div class="cert-body"><div class="cert-title">' + esc(c.title) + '</div>' +
           '<div class="cert-sub">' + esc(c.issuer) + ' · ' + esc(c.date) + '</div></div></a>' +
           (/^https:\/\//.test(c.verify || '') ? '<a class="cert-verify" href="' + esc(c.verify) + '" target="_blank" rel="noopener">Verify with the issuer ↗</a>' : '') + '</div>'
         ).join('');
         document.getElementById('certificates').hidden = false;
+        const all = document.getElementById('certAll');
+        all.textContent = 'Show all ' + certs.length;
+        all.onclick = () => {
+          const open = all.dataset.open !== '1';
+          all.dataset.open = open ? '1' : '';
+          all.textContent = open ? 'Show the main ones' : 'Show all ' + certs.length;
+          cs.querySelectorAll('.cert-card').forEach((el, i) => { el.hidden = !open && anyMain && !certs[i].main; });
+          cs.scrollLeft = 0;
+        };
       }
       document.querySelectorAll('a[href="#certificates"]').forEach(a => { a.hidden = !certs.length; });
 

@@ -416,6 +416,7 @@ function renderCourses() {
           <div><label>Type</label><select onchange="state.courses[${i}].type=this.value;markDirty()">${optionList(['Certificate', 'Coursework'], c.type)}</select></div>
           <div><label>Status</label><select onchange="state.courses[${i}].status=this.value;markDirty()">${optionList(['Completed', 'In progress'], c.status)}</select></div>
         </div>
+        <label>Group on the site (coursework only)</label><input type="text" value="${esc(c.group || '')}" oninput="state.courses[${i}].group=this.value.trim();markDirty()">
         <label>What it covers (one line)</label>
         <input type="text" value="${esc(c.topics)}" oninput="state.courses[${i}].topics=this.value;markDirty()">
         <label>Credential link (optional, starts with https://)</label>

@@ -173,7 +173,8 @@
         "sahodaya-mun-2024-high-commendation",
         "sahodaya-mun-2024-participation",
         "dps-rau-mun-2024"
-      ]
+      ],
+      "poster": "images/real/mu20-poster.jpg"
     },
     {
       "tag": "₹3,100 Prize",
@@ -216,6 +217,126 @@
   ],
   "courses": [
     {
+      "name": "Business and Management",
+      "org": "IIM Kozhikode · BMS 101",
+      "when": "Semester I, 2025–26",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "How managers create value: strategy, the core business functions, entrepreneurship and governance, taught through cases and a factory visit.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Creating and Managing Customers",
+      "org": "IIM Kozhikode · BMS 201",
+      "when": "Semester II, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Segmentation, targeting and positioning, consumer behaviour, marketing cases and a capstone project.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Organisational Behaviour",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Leadership, culture, power and politics, conflict and change, and diversity and inclusion, through cases such as Southwest Airlines and Yelp.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Introduction to Law",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Contract law and remedies for breach, trademarks and intellectual property, and e-commerce law, taught through case presentations.",
+      "link": "",
+      "group": "Business"
+    },
+    {
+      "name": "Introduction to Accounting and Finance",
+      "org": "IIM Kozhikode · BMS 105",
+      "when": "Semester I, 2025–26",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "From journal entries to financial statements, with ratio, horizontal and vertical analysis of listed companies.",
+      "link": "",
+      "group": "Finance, economics and maths"
+    },
+    {
+      "name": "Management Accounting",
+      "org": "IIM Kozhikode · BMS 205",
+      "when": "Semester II, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Cost concepts and classification, and cost control versus cost reduction: accounting for internal decisions.",
+      "link": "",
+      "group": "Finance, economics and maths"
+    },
+    {
+      "name": "Fundamentals of Economic Analysis",
+      "org": "IIM Kozhikode · BMS 103",
+      "when": "Semester I, 2025–26",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Economic reasoning for managers: how markets work, market failures and inflation.",
+      "link": "",
+      "group": "Finance, economics and maths"
+    },
+    {
+      "name": "The Art of Mathematics",
+      "org": "IIM Kozhikode · BMS 202",
+      "when": "Semester II, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Mathematical reasoning: sets and countability, limits and linear algebra.",
+      "link": "",
+      "group": "Finance, economics and maths"
+    },
+    {
+      "name": "Computation and Artificial Intelligence",
+      "org": "IIM Kozhikode · BMS 204",
+      "when": "Semester II, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Python with NumPy, pandas and matplotlib for business data, plus the machine-learning workflow and responsible AI.",
+      "link": "",
+      "group": "Computing and optimisation"
+    },
+    {
+      "name": "Algorithmic Thinking and the Art of Programming",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Algorithmic problem-solving and programming, starting from sets, countability and the limits of what can be computed.",
+      "link": "",
+      "group": "Computing and optimisation"
+    },
+    {
+      "name": "Mathematical Optimization",
+      "org": "IIM Kozhikode",
+      "when": "Semester III, 2026",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Linear programming, the simplex method, duality and transportation problems, applied to product mix, portfolios and logistics.",
+      "link": "",
+      "group": "Computing and optimisation"
+    },
+    {
+      "name": "Computing in Practice",
+      "org": "IIM Kozhikode · BMS 106",
+      "when": "Semester I, 2025–26",
+      "type": "Coursework",
+      "status": "Completed",
+      "topics": "Working out what data a real system needs, starting with Bharat Petroleum's dealer rewards programme, and presenting it in charts.",
+      "link": "",
+      "group": "Computing and optimisation"
+    },
+    {
       "name": "Excel Skills for Business: Essentials",
       "org": "Macquarie University · Coursera",
       "when": "Jul 2026",
@@ -232,90 +353,18 @@
       "status": "Completed",
       "topics": "Passed the Certificate 'A' examination with an A grade as a cadet of 9 MP Battalion NCC, Indore, after the CATC-II annual training camp (Aug 2022).",
       "link": "https://jeetjhawar.github.io/images/certificates/ncc-a-certificate-2023.jpg"
-    },
-    {
-      "name": "Computation and Artificial Intelligence",
-      "org": "IIM Kozhikode · BMS 204",
-      "when": "Semester II, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Python with NumPy, pandas and matplotlib for business data, plus the machine-learning workflow and responsible AI.",
-      "link": ""
-    },
-    {
-      "name": "Creating and Managing Customers",
-      "org": "IIM Kozhikode · BMS 201",
-      "when": "Semester II, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Segmentation, targeting and positioning, consumer behaviour, marketing cases and a capstone project.",
-      "link": ""
-    },
-    {
-      "name": "Introduction to Accounting and Finance",
-      "org": "IIM Kozhikode · BMS 105",
-      "when": "Semester I, 2025–26",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "From journal entries to financial statements, with ratio, horizontal and vertical analysis of listed companies.",
-      "link": ""
-    },
-    {
-      "name": "Management Accounting",
-      "org": "IIM Kozhikode · BMS 205",
-      "when": "Semester II, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Cost concepts and classification, and cost control versus cost reduction: accounting for internal decisions.",
-      "link": ""
-    },
-    {
-      "name": "Fundamentals of Economic Analysis",
-      "org": "IIM Kozhikode · BMS 103",
-      "when": "Semester I, 2025–26",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Economic reasoning for managers: how markets work, market failures and inflation.",
-      "link": ""
-    },
-    {
-      "name": "Business and Management",
-      "org": "IIM Kozhikode · BMS 101",
-      "when": "Semester I, 2025–26",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "How managers create value: strategy, the core business functions, entrepreneurship and governance, taught through cases and a factory visit.",
-      "link": ""
-    },
-    {
-      "name": "The Art of Mathematics",
-      "org": "IIM Kozhikode · BMS 202",
-      "when": "Semester II, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Mathematical reasoning: sets and countability, limits and linear algebra.",
-      "link": ""
-    },
-    {
-      "name": "Organisational Behaviour",
-      "org": "IIM Kozhikode",
-      "when": "Semester III, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Leadership, culture, power and politics, conflict and change, and diversity and inclusion, through cases such as Southwest Airlines and Yelp.",
-      "link": ""
-    },
-    {
-      "name": "Algorithmic Thinking and the Art of Programming",
-      "org": "IIM Kozhikode",
-      "when": "Semester III, 2026",
-      "type": "Coursework",
-      "status": "Completed",
-      "topics": "Algorithmic problem-solving and programming, starting from sets, countability and the limits of what can be computed.",
-      "link": ""
     }
   ],
   "certificates": [
+    {
+      "id": "jarurat-care-hr-internship-2026",
+      "title": "Certificate of Internship — HR",
+      "issuer": "Jarurat Care Foundation · 210 hours over two months",
+      "date": "4 Jul – 4 Sep 2026",
+      "img": "images/certificates/jarurat-care-hr-internship-2026.jpg",
+      "thumb": "images/certificates/thumbs/jarurat-care-hr-internship-2026.jpg",
+      "verify": "https://verifycertificateportal.netlify.app/?id=CERT-151AD6DC"
+    },
     {
       "id": "chess-day-trophy-2026-first",
       "title": "1st place, Under-20 · 6 of 6 points",

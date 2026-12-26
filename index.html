@@ -123,8 +123,9 @@
     font-size: 0.82rem; font-weight: 600; color: #a6eeb8;
   }
   .hero-open::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--c-green); }
-  h1.hero-title { font-weight: 850; font-stretch: 116%; font-size: clamp(3.2rem, 11.2vw, 9.6rem); line-height: 0.92; letter-spacing: -0.025em; color: var(--white); }
-  .hero-role { margin: 20px 0 14px; font-size: clamp(1.02rem, 1.4vw, 1.2rem); font-weight: 600; color: var(--c-magenta); }
+  h1.hero-title { font-weight: 850; font-stretch: 116%; font-size: clamp(3.2rem, 12.4vw, 10.8rem); line-height: 0.9; margin-left: -0.045em; letter-spacing: -0.025em; color: var(--white); }
+  .hero-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; margin-top: 40px; }
+  .hero-role { font-size: clamp(1.2rem, 1.9vw, 1.6rem); font-weight: 600; line-height: 1.35; letter-spacing: -0.01em; color: var(--c-magenta); }
   .hero-desc { max-width: 560px; margin-bottom: 30px; font-size: 1.1rem; line-height: 1.65; color: var(--grey-1); }
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
   .btn-play, .btn-info {
@@ -151,6 +152,7 @@
   /* ───────────────────────── SECTIONS ───────────────────────── */
   main { position: relative; z-index: 3; }
   .row-section, #experience { position: relative; padding: 104px 0 0; }
+  #experience, #courses { margin-top: 104px; padding-bottom: 104px; background: var(--bg-soft); }
   .row-head { padding: 0 var(--pad); margin-bottom: 34px; }
   .row-title { font-size: clamp(1.8rem, 3.2vw, 2.7rem); font-weight: 800; font-stretch: 108%; letter-spacing: -0.02em; line-height: 1.08; color: var(--white); }
   .row-kicker { margin-top: 10px; max-width: 62ch; font-size: 1rem; line-height: 1.55; color: var(--grey-2); }
@@ -159,12 +161,12 @@
   .row-scroll { display: flex; gap: 16px; overflow-x: auto; padding: 6px var(--pad) 18px; scroll-behavior: smooth; scroll-padding: 0 var(--pad); scrollbar-width: none; }
   .row-scroll::-webkit-scrollbar { display: none; }
   .row-arrow {
-    position: absolute; top: calc(50% - 32px); z-index: 20; width: 46px; height: 46px; border-radius: 50%;
+    position: absolute; top: -84px; z-index: 20; width: 46px; height: 46px; border-radius: 50%;
     border: 1px solid rgba(160,205,250,0.35); background: rgba(7,12,22,0.9); color: var(--white); font-size: 1.5rem; line-height: 1; padding-bottom: 4px; cursor: pointer;
     transition: background 0.2s;
   }
   .row-arrow:hover { background: #1c3a5e; }
-  .row-arrow.left { left: 16px; } .row-arrow.right { right: 16px; }
+  .row-arrow.left { right: calc(var(--pad) + 56px); } .row-arrow.right { right: var(--pad); }
 
   /* ───────────────────────── WORK ───────────────────────── */
   .work-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; padding: 0 var(--pad); }
@@ -174,9 +176,11 @@
   }
   .wcard.half { grid-column: span 3; }
   .wcard:hover, .wcard:focus-visible { border-color: rgba(125,211,252,0.6); background: var(--card-hi); }
-  .w-shot { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: #0a101b; }
-  .w-shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform 0.7s cubic-bezier(0.2,0.8,0.2,1); }
-  .wcard:hover .w-shot > img:first-child { transform: scale(1.025); }
+  .w-shot { position: relative; overflow: hidden; aspect-ratio: 16 / 10; background: linear-gradient(160deg, #1b3354, #0f1c30 70%); }
+  .w-shot { --in: 22px; }
+  .wcard.half .w-shot { --in: 34px; }
+  .w-shot img { position: absolute; top: var(--in); left: var(--in); width: calc(100% - 2 * var(--in)); height: calc(100% - var(--in)); border-radius: 9px 9px 0 0; box-shadow: 0 14px 44px rgba(0,0,0,0.5); object-fit: cover; object-position: top; transition: transform 0.7s cubic-bezier(0.2,0.8,0.2,1); }
+  .wcard:hover .w-shot > img:first-child { transform: translateY(-6px); }
   .w-body { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
   .w-meta { font-size: 0.84rem; color: var(--grey-2); }
   .w-body h3 { margin: 8px 0 8px; font-size: 1.28rem; font-weight: 750; letter-spacing: -0.012em; line-height: 1.2; color: var(--white); }
@@ -195,14 +199,14 @@
   /* ───────────────────────── EXPERIENCE ───────────────────────── */
   .exp-list { margin: 0 var(--pad); border-top: 1px solid var(--line); }
   .exp {
-    display: grid; grid-template-columns: 170px minmax(0, 1fr) 190px; gap: 32px; align-items: center;
+    display: grid; grid-template-columns: 165px 250px minmax(0, 1fr) 150px; gap: 32px; align-items: start;
     padding: 28px 0; border-bottom: 1px solid var(--line); cursor: pointer;
   }
-  .exp-when { align-self: start; padding-top: 4px; font-size: 0.92rem; font-weight: 600; color: var(--grey-2); font-variant-numeric: tabular-nums; }
+  .exp-when { padding-top: 4px; font-size: 0.92rem; font-weight: 600; color: var(--grey-2); font-variant-numeric: tabular-nums; }
   .exp h3 { font-size: 1.28rem; font-weight: 750; letter-spacing: -0.012em; color: var(--white); transition: color 0.2s; }
   .exp:hover h3 { color: var(--c-magenta); }
-  .exp-org { margin: 3px 0 9px; font-size: 0.95rem; font-weight: 500; color: var(--c-magenta); }
-  .exp p { max-width: 68ch; font-size: 0.96rem; line-height: 1.62; color: var(--grey-2); }
+  .exp-org { margin: 4px 0 0; font-size: 0.95rem; font-weight: 500; color: var(--c-magenta); }
+  .exp p { max-width: 64ch; font-size: 0.96rem; line-height: 1.62; color: var(--grey-2); }
   .exp img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 9px; border: 1px solid var(--line); }
 
   /* ───────────────────────── TOP ACHIEVEMENTS ───────────────────────── */
@@ -227,18 +231,20 @@
   .edu:hover img, .edu:focus-visible img { border-color: var(--c-magenta); }
   .edu h3 { margin: 16px 0 5px; font-size: 1.2rem; font-weight: 750; color: var(--white); }
   .edu p { font-size: 0.94rem; line-height: 1.55; color: var(--grey-2); }
-  .course-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 36px; padding: 0 var(--pad); }
-  .course-card { padding: 18px 0 20px; border-top: 1px solid var(--line); }
-  .course-card h3 { font-family: 'Inter', sans-serif; font-size: 1rem; font-weight: 600; line-height: 1.35; color: var(--white); }
-  .course-org { margin-top: 4px; font-size: 0.84rem; color: var(--grey-3); }
-  .course-card p { margin-top: 7px; font-size: 0.89rem; line-height: 1.5; color: var(--grey-2); }
+  .course-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 56px 44px; padding: 0 var(--pad); }
+  .course-col h3 { padding-bottom: 14px; border-bottom: 2px solid rgba(125,211,252,0.55); font-size: 1.2rem; font-weight: 750; color: var(--white); }
+  .course-card { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .course-card h4 { font-size: 1rem; font-weight: 600; line-height: 1.35; color: var(--white); }
+  .course-org { margin-top: 3px; font-size: 0.82rem; color: var(--grey-3); }
+  .course-card p { margin-top: 6px; font-size: 0.9rem; line-height: 1.5; color: var(--grey-2); }
   .course-link { display: inline-block; margin-top: 9px; font-size: 0.86rem; font-weight: 600; color: var(--c-magenta); text-underline-offset: 3px; }
-  .genre-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 0 var(--pad); }
-  .genre-tile { padding: 26px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
-  .genre-tile h3 { font-size: 1.22rem; font-weight: 750; color: var(--white); }
-  .g-level { margin: 5px 0 16px; font-size: 0.88rem; color: var(--c-magenta); }
-  .genre-tile ul { list-style: none; }
-  .genre-tile li { padding: 8px 0; border-top: 1px solid rgba(148,190,235,0.1); font-size: 0.93rem; line-height: 1.45; color: var(--grey-1); }
+  .course-col.wide { grid-column: 1 / -1; }
+  .course-col.wide > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 44px; }
+  .skill-list { margin: 0 var(--pad); border-top: 1px solid var(--line); }
+  .skill { display: grid; grid-template-columns: 220px minmax(0, 1fr) 250px; gap: 32px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line); }
+  .skill h3 { font-size: 1.22rem; font-weight: 750; color: var(--white); }
+  .skill p { max-width: 62ch; font-size: 1rem; line-height: 1.6; color: var(--grey-1); }
+  .skill span { font-size: 0.88rem; line-height: 1.5; color: var(--c-magenta); }
 
   /* ─────────────────── CONTACT / BILLBOARD ─────────────────── */
   #contact {
@@ -262,24 +268,12 @@
   .contact-chip:hover { border-color: var(--c-cyan); background: rgba(30,30,30,0.9); transform: translateY(-3px); box-shadow: 0 8px 26px rgba(34,211,238,0.18); }
   .contact-chip svg { width: 17px; height: 17px; fill: currentColor; }
 
-  /* ─────────────────── FOOTER (Netflix style) ─────────────────── */
-  footer {
-    padding: 56px var(--pad) 40px;
-    color: var(--grey-3);
-  }
-  .foot-social { display: flex; gap: 22px; margin-bottom: 28px; }
-  .foot-social a { color: var(--grey-1); transition: color 0.25s, transform 0.2s, filter 0.25s; display: inline-flex; }
-  .foot-social a:hover { color: var(--c-cyan); transform: translateY(-2px); filter: drop-shadow(0 0 10px rgba(34,211,238,0.6)); }
-  .foot-social svg { width: 22px; height: 22px; fill: currentColor; }
-  .foot-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr);
-    gap: 14px 20px; margin-bottom: 34px;
-  }
-  .foot-grid a {
-    font-size: 0.9rem; color: var(--grey-2); text-decoration: none;
-  }
-  .foot-grid a:hover { text-decoration: underline; color: var(--grey-2); }
-  .foot-copy { font-size: 0.84rem; line-height: 1.8; }
+  /* ─────────────────── FOOTER ─────────────────── */
+  footer { padding: 28px var(--pad) 36px; color: var(--grey-3); }
+  .foot-line { display: flex; flex-wrap: wrap; gap: 12px 28px; font-size: 0.9rem; }
+  .foot-line span { margin-right: auto; }
+  .foot-line a { color: var(--grey-2); text-decoration: none; }
+  .foot-line a:hover { color: var(--white); text-decoration: underline; text-underline-offset: 3px; }
 
   /* ─────────────────── MODAL ─────────────────── */
   .modal-backdrop {
@@ -380,13 +374,15 @@
     background: var(--card); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; overflow: hidden;
     transition: transform 0.3s cubic-bezier(0.2,0.9,0.3,1), border-color 0.3s, box-shadow 0.3s;
   }
-  .cert-card:hover, .cert-card:focus-visible {
+  .cert-card:hover, .cert-card:focus-within {
     transform: translateY(-4px); border-color: rgba(56,189,248,0.55);
     box-shadow: 0 14px 36px rgba(0,0,0,0.7);
   }
   .cert-card img { display: block; width: 100%; height: 196px; object-fit: contain; background: #0b0b0d; }
   .cert-body { padding: 11px 13px 13px; }
   .cert-title { font-size: 0.84rem; font-weight: 600; color: var(--white); line-height: 1.3; }
+  .cert-card > a:first-child { display: block; color: inherit; text-decoration: none; }
+  .cert-verify { display: inline-block; margin: 0 13px 13px; font-size: 0.8rem; font-weight: 600; color: var(--c-magenta); text-underline-offset: 3px; }
   .cert-sub { margin-top: 4px; font-size: 0.72rem; color: var(--grey-2); line-height: 1.4; }
 
 
@@ -418,14 +414,16 @@
     nav.links a { padding: 15px 5%; border-top: 1px solid var(--line); font-size: 0.9rem; }
     .hamburger { display: block; }
     .modal-body { padding: 20px 20px 28px; }
-    .foot-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 1020px) {
     .hero-stats { margin-top: 56px; }
     .wcard, .wcard.half { grid-column: span 3; }
-    .exp { grid-template-columns: 130px minmax(0, 1fr); }
+    .exp { grid-template-columns: 130px minmax(0, 1fr); gap: 8px 32px; }
+    .exp p { grid-column: 2; }
+    .skill { grid-template-columns: 170px minmax(0, 1fr); gap: 6px 32px; }
+    .skill span { grid-column: 2; }
     .exp img { display: none; }
-    .genre-grid, .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .course-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     #achScroll { display: flex; }
     .card-ranked { flex: 0 0 250px; }
     .rank-num { font-size: 10rem; }
@@ -441,13 +439,20 @@
     .work-grid { grid-template-columns: 1fr; gap: 16px; }
     .wcard, .wcard.half { grid-column: auto; }
     .exp { grid-template-columns: 1fr; gap: 6px; padding: 24px 0; }
-    .edu-grid, .genre-grid, .course-grid { grid-template-columns: 1fr; }
+    .edu-grid, .course-grid, .course-col.wide > div, .skill { grid-template-columns: 1fr; }
+    .exp p, .skill span { grid-column: auto; }
+    .course-grid { gap: 40px; }
+    #experience, #courses { margin-top: 76px; padding-bottom: 76px; }
+    h1.hero-title { font-size: 20vw; }
+    .hero-row { grid-template-columns: 1fr; gap: 16px; margin-top: 24px; }
+    .w-shot, .wcard.half .w-shot { --in: 18px; }
     .small-work { grid-template-columns: 1fr; gap: 10px; }
     .srow { grid-template-columns: 1fr auto; gap: 4px 12px; }
     .srow p { grid-column: 1 / -1; order: 3; }
     .edu-grid { gap: 30px; }
     .course-card p { display: none; }
     .row-arrow { display: none; }
+    .foot-line span { flex-basis: 100%; }
     #contact { margin-top: 90px; padding-top: 100px; padding-bottom: 100px; }
   }
 </style>
@@ -483,7 +488,9 @@
     <div>
       <div class="hero-open">Open to internships</div>
       <h1 class="hero-title">Jeet Jhawar</h1>
-      <p class="hero-role">BMS (Honours) student at IIM Kozhikode</p>
+      <div class="hero-row">
+      <p class="hero-role">BMS (Honours) student<br>at IIM Kozhikode</p>
+      <div>
       <p class="hero-desc">I like building small, useful things and running the operations around them. Looking for internships in AI and automation, operations, finance or marketing.</p>
       <div class="hero-actions">
         <a class="btn-play" href="assets/Jeet_Jhawar_Resume.pdf" download>
@@ -496,6 +503,8 @@
         </a>
       </div>
       <p class="hero-sub">Updated Dec 2026. Also as a <a href="assets/Jeet_Jhawar_Resume.docx" download>Word file</a>.</p>
+      </div>
+      </div>
     </div>
   </div>
   <div class="hero-stats" id="heroStats"></div>
@@ -541,7 +550,7 @@
     </div>
 
     <div class="wcard reveal" data-modal="game-night" tabindex="0" role="button" aria-label="Induction-week games">
-      <div class="w-shot"><img src="images/film/gn-1.jpg" alt="" loading="lazy" decoding="async"></div>
+      <div class="w-shot"><img src="images/film/gn-2.jpg" alt="" loading="lazy" decoding="async"></div>
       <div class="w-body">
         <div class="w-meta">Induction week · 2026</div>
         <h3>Induction-week games</h3>
@@ -587,8 +596,7 @@
       <div>
         <h3>Council Member</h3>
         <div class="exp-org">Students' Council, IIM Kozhikode</div>
-        <p>Event logistics, budgets and sponsor outreach, including the sponsorship plan for Kaivalya, the first annual BMS fest (February 2027).</p>
-      </div>
+      </div>        <p>Event logistics, budgets and sponsor outreach, including the sponsorship plan for Kaivalya, the first annual BMS fest (February 2027).</p>
       <img src="images/real/iimk-rangeela-crowd.jpg" alt="" loading="lazy" decoding="async">
     </div>
 
@@ -597,8 +605,7 @@
       <div>
         <h3>Own Venture</h3>
         <div class="exp-org">Blind Bluff</div>
-        <p>Started a small games brand in Kochi and built its whole online store. Three card games are listed and murder mysteries are in production; orders are paused for now.</p>
-      </div>
+      </div>        <p>Started a small games brand in Kochi and built its whole online store. Three card games are listed and murder mysteries are in production; orders are paused for now.</p>
       <img src="images/film/bb-2.jpg" alt="" loading="lazy" decoding="async">
     </div>
 
@@ -607,8 +614,7 @@
       <div>
         <h3>Senior Marketing Manager</h3>
         <div class="exp-org">NextGenix</div>
-        <p>Ran sales and marketing at a website and app development firm, working directly with the CEO. Managed the sales team, client relationships, social media and campaigns, and built the team's lead tools.</p>
-      </div>
+      </div>        <p>Ran sales and marketing at a website and app development firm, working directly with the CEO. Managed the sales team, client relationships, social media and campaigns, and built the team's lead tools.</p>
       <img src="images/real/nextgenix-strategy-cover.jpg" style="object-position: left" alt="" loading="lazy" decoding="async">
     </div>
 
@@ -617,8 +623,7 @@
       <div>
         <h3>HR Intern</h3>
         <div class="exp-org">Jarurat Care Foundation</div>
-        <p>210 hours of HR work at a cancer-care NGO: candidate coordination and interview scheduling. Automated the interview confirmations over WhatsApp with Python.</p>
-      </div>
+      </div>        <p>210 hours of HR work at a cancer-care NGO: candidate coordination and interview scheduling. Automated the interview confirmations over WhatsApp with Python.</p>
       <img src="images/real/jarurat-strategy-cover.jpg" alt="" loading="lazy" decoding="async">
     </div>
 
@@ -627,8 +632,7 @@
       <div>
         <h3>Head Boy</h3>
         <div class="exp-org">St. Arnold's School, Indore</div>
-        <p>Led the student council of a 1,000+ student school, and shortlisted 20 MUN delegates from 100+ applicants with a scoring rubric.</p>
-      </div>
+      </div>        <p>Led the student council of a 1,000+ student school, and shortlisted 20 MUN delegates from 100+ applicants with a scoring rubric.</p>
       <img src="images/real/masters-summit-delegation.jpg" alt="" loading="lazy" decoding="async">
     </div>
   </div>
@@ -686,7 +690,7 @@
 <section class="row-section" id="courses">
   <div class="row-head reveal">
     <h2 class="row-title">Courses and certifications</h2>
-    <p class="row-kicker">The courses most relevant to business, finance and tech.</p>
+    <p class="row-kicker">IIM Kozhikode coursework, plus two certificates.</p>
   </div>
   <div class="course-grid" id="courseGrid"></div>
 </section>
@@ -695,68 +699,15 @@
 <section class="row-section" id="skills">
   <div class="row-head reveal">
     <h2 class="row-title">Skills</h2>
-    <p class="row-kicker">Each one with the place I used it.</p>
+    <p class="row-kicker">What I work with, and where I used it.</p>
   </div>
-  <div class="genre-grid">
-    <div class="genre-tile reveal">
-      <h3>Web &amp; Apps</h3>
-      <div class="g-level">Council platform, store, Readable</div>
-      <ul>
-        <li>AI-assisted development with Claude Code</li>
-        <li>Next.js, React, Supabase, Firebase</li>
-        <li>Payments and shipping: Razorpay, Shiprocket</li>
-      </ul>
-    </div>
-
-    <div class="genre-tile reveal">
-      <h3>Automation</h3>
-      <div class="g-level">NextGenix, Jarurat Care</div>
-      <ul>
-        <li>Python: Selenium, BeautifulSoup, REST APIs</li>
-        <li>WhatsApp confirmations and alerts</li>
-        <li>Lead scraping and enrichment</li>
-      </ul>
-    </div>
-
-    <div class="genre-tile reveal">
-      <h3>Data &amp; Finance</h3>
-      <div class="g-level">Retail analysis, event P&amp;L</div>
-      <ul>
-        <li>Excel and Sheets: pivot tables, XLOOKUP</li>
-        <li>pandas, SciPy, hypothesis testing</li>
-        <li>Budgeting and P&amp;L tracking</li>
-      </ul>
-    </div>
-
-    <div class="genre-tile reveal">
-      <h3>Sales &amp; Marketing</h3>
-      <div class="g-level">NextGenix, council sponsors</div>
-      <ul>
-        <li>Sales team management</li>
-        <li>Client relationships and campaigns</li>
-        <li>B2B outreach and pipeline tracking</li>
-      </ul>
-    </div>
-
-    <div class="genre-tile reveal">
-      <h3>Operations</h3>
-      <div class="g-level">SEQUEL 26, campus events</div>
-      <ul>
-        <li>End-to-end event management</li>
-        <li>Vendors, budgets and run-of-show</li>
-        <li>Hiring coordination and scheduling</li>
-      </ul>
-    </div>
-
-    <div class="genre-tile reveal">
-      <h3>Communication</h3>
-      <div class="g-level">2× Best Delegate, Head Boy</div>
-      <ul>
-        <li>Public speaking, debate and negotiation</li>
-        <li>Reporting to leadership and faculty</li>
-        <li>Video editing in DaVinci Resolve</li>
-      </ul>
-    </div>
+  <div class="skill-list">
+    <div class="skill reveal"><h3>Web &amp; Apps</h3><p>AI-assisted development with Claude Code, Next.js, React, Supabase, Firebase, Razorpay and Shiprocket integration</p><span>Council platform, store, Readable</span></div>
+    <div class="skill reveal"><h3>Automation</h3><p>Python with Selenium, BeautifulSoup and REST APIs, WhatsApp confirmations and alerts, lead scraping and enrichment</p><span>NextGenix, Jarurat Care</span></div>
+    <div class="skill reveal"><h3>Data &amp; Finance</h3><p>Excel and Sheets (pivot tables, XLOOKUP), pandas, SciPy, hypothesis testing, budgeting and P&amp;L tracking</p><span>Retail analysis, event P&amp;L</span></div>
+    <div class="skill reveal"><h3>Sales &amp; Marketing</h3><p>Sales team management, client relationships and campaigns, B2B outreach and pipeline tracking</p><span>NextGenix, council sponsors</span></div>
+    <div class="skill reveal"><h3>Operations</h3><p>End-to-end event management, vendors, budgets and run-of-show, hiring coordination and scheduling</p><span>SEQUEL 26, campus events</span></div>
+    <div class="skill reveal"><h3>Communication</h3><p>Public speaking, debate and negotiation, reporting to leadership and faculty, video editing in DaVinci Resolve</p><span>MUN, Head Boy</span></div>
   </div>
 </section>
 
@@ -795,41 +746,12 @@
 
 <!-- ═════════════ FOOTER ═════════════ -->
 <footer>
-  <div class="foot-social">
-    <a href="https://linkedin.com/in/jeetjhawar" target="_blank" rel="noopener" aria-label="LinkedIn">
-      <svg viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-    </a>
-    <a class="social-instagram" href="https://www.instagram.com/jeetjhawar_/" target="_blank" rel="noopener" aria-label="Instagram">
-      <svg viewBox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
-    </a>
-    <a class="social-github" href="https://github.com/JEETJHAWAR" target="_blank" rel="noopener" aria-label="GitHub">
-      <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
-    </a>
-    <a href="mailto:jeetjhawar700@gmail.com" aria-label="Email">
-      <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-    </a>
-  </div>
-  <div class="foot-grid">
-    <a href="#work">Work</a>
-    <a href="#experience">Experience</a>
-    <a href="#achievements">Achievements</a>
-    <a href="#certificates">Certificates</a>
-    <a href="#education">Education</a>
-    <a href="#courses">Courses</a>
-    <a href="#skills">Skills</a>
-    <a href="assets/Jeet_Jhawar_Certificates.pdf" target="_blank" rel="noopener">Certificates (PDF)</a>
-    <a href="https://scouncilbms.vercel.app" target="_blank" rel="noopener">Students' Council site</a>
-    <a href="readability/">Readable</a>
-    <a href="https://blindbluff.com" target="_blank" rel="noopener">Blind Bluff</a>
-    <a href="assets/Jeet_Jhawar_Resume.docx" download>Resume (.docx)</a>
+  <div class="foot-line">
+    <span>© 2026 Jeet Jhawar</span>
     <a href="assets/Jeet_Jhawar_Resume.pdf" download>Resume (PDF)</a>
-    <a href="mailto:jeetjhawar700@gmail.com">Email</a>
-    <a href="https://linkedin.com/in/jeetjhawar" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="assets/Jeet_Jhawar_Resume.docx" download>Resume (Word)</a>
+    <a href="assets/Jeet_Jhawar_Certificates.pdf" target="_blank" rel="noopener">Certificates (PDF)</a>
     <a href="#home">Back to top</a>
-    <a href="#contact">Contact</a>
-  </div>
-  <div class="foot-copy">
-    © 2026 Jeet Jhawar
   </div>
 </footer>
 
@@ -862,7 +784,7 @@ const MODALS = {
   'retail': {"img": "images/film/ra-1.jpg", "title": "Retail Sales Analytics", "meta": ["<span class=\"match\">Data analysis</span>", "Python · pandas · seaborn · SciPy", "2026"], "desc": "An end-to-end exploratory analysis of 1,000 supermarket invoices across three branches (January–March 2019): revenue mix by branch and product line, hourly and weekday demand, customer ratings, and a Welch t-test on member versus non-member baskets, closing with recommendations. The findings are specific: a lunchtime bump, a dead 4–5 pm and 7 pm as the money hour; the best weekday out-earning the worst by 48%; and no significant difference in basket size between members and non-members (p = 0.53).", "metrics": [["1,000", "invoices across 3 branches"], ["+48%", "best weekday vs worst"], ["p = 0.53", "membership doesn't lift basket size"]], "pills": ["pandas", "seaborn", "Hypothesis Testing", "Retail Analytics"], "link": ["https://github.com/JEETJHAWAR/retail-sales-analytics", "View the code on GitHub"]},
   'game-night': {"img": "images/film/gn-1.jpg", "title": "Induction-Week Browser Games", "meta": ["<span class=\"match\">Live event</span>", "Built & shipped", "IIM Kozhikode", "2026"], "desc": "Built browser games for induction week and ran them on real players — an escape room, a murder mystery and a live quiz that held 100 players at once. Writing the puzzles was half the job; the other half was engineering for the worst case: simultaneous players, one shot at a first impression, no restarts. Everything shipped in the browser — HTML/JS up front, and a game night that actually worked.", "metrics": [["100 players", "live in one quiz session"], ["3 games", "escape room · murder mystery · quiz"], ["Zero installs", "everything ran in the browser"]], "pills": ["HTML/JS", "Game Design", "Live Events", "Shipping Under Deadline"]},
   'automation': {"img": "images/real/lead-scraper-code.jpg", "title": "Automation, Shipped", "meta": ["<span class=\"match\">In use</span>", "Python · Selenium · Firebase · React", "Built solo & in small teams", "2026"], "desc": "A running collection of small tools that remove real work. Python/Selenium WhatsApp automation that sends interview confirmations at Jarurat Care. A weather-alert system monitoring 200+ Indian cities and broadcasting over WhatsApp — built with a team of three. A Firebase/React app that keeps Student Council meeting records searchable instead of scattered. None of it is a demo; each one replaced a manual process someone was doing by hand.", "metrics": [["200+ cities", "monitored by the weather-alert bot"], ["3 tools", "in production, replacing manual work"], ["Team of 3", "on the weather-alert build"]], "pills": ["Python", "Selenium", "Firebase & React", "Process Automation"]},
-  'care': {"img": "images/real/jarurat-strategy-cover.jpg", "title": "HR Intern — Jarurat Care Foundation", "meta": ["<span class=\"match\">Internship</span>", "Healthcare NGO — cancer care", "4 Jul – 4 Sep 2026"], "desc": "Two months of HR operations at an NGO supporting cancer patients and caregivers across India: candidate coordination, interview scheduling and confirmations. Sending confirmations by hand was slow and repetitive, so I automated it with a Python/Selenium script that messages candidates on WhatsApp.", "metrics": [["210 hours", "over two months"], ["End-to-end", "candidate coordination and scheduling"], ["Automated", "confirmations with Python/Selenium"]], "pills": ["HR Operations", "Candidate Experience", "WhatsApp Automation", "Social Impact"]},
+  'care': {"img": "images/real/jarurat-strategy-cover.jpg", "title": "HR Intern — Jarurat Care Foundation", "meta": ["<span class=\"match\">Internship</span>", "Healthcare NGO — cancer care", "4 Jul – 4 Sep 2026"], "desc": "Two months of HR operations at an NGO supporting cancer patients and caregivers across India: candidate coordination, interview scheduling and confirmations. Sending confirmations by hand was slow and repetitive, so I automated it with a Python/Selenium script that messages candidates on WhatsApp.", "metrics": [["210 hours", "over two months"], ["End-to-end", "candidate coordination and scheduling"], ["Automated", "confirmations with Python/Selenium"]], "pills": ["HR Operations", "Candidate Experience", "WhatsApp Automation", "Social Impact"], "link": ["https://verifycertificateportal.netlify.app/?id=CERT-151AD6DC", "Verify the certificate"], "proof": ["jarurat-care-hr-internship-2026"]},
   'sequel': {"img": "images/work/sequel-tickets.jpg", "title": "SEQUEL 26 — Freshers' Night", "meta": ["<span class=\"match\">Overall lead</span>", "IIM Kozhikode · Kochi campus", "Sep 2026"], "desc": "Led SEQUEL 26 — the night BMS-01 hosted the incoming BMS-02 batch — at the head of a six-person core team, from venue and vendors to run-of-show. Built the ticketing too: a registration site with UPI payment checks, QR-coded passes and an admin dashboard that sold 150+ passes and ₹1.67 lakh in tickets. Designed the night's games — a treasure hunt, The Last Five and a freshers' puzzle round — and closed the books fast: all 27 payments tracked into a full P&L, receipts attached, within two days of the event.", "metrics": [["₹1.67 lakh", "in ticket sales"], ["150+ passes", "sold across both BMS batches"], ["2 days", "from event night to a full P&L"]], "pills": ["Event Leadership", "Budgeting & P&L", "Ticketing Tech", "Game Design"], "link": ["https://jeetjhawar.github.io/sequel26/", "See the ticketing site"]},
   'pipeline': {"img": "images/real/iimk-rangeela-crowd.jpg", "title": "Council operations: sponsors, budgets, events", "meta": ["<span class=\"match\">Council Member</span>", "IIM Kozhikode", "Jan 2026 – Present"], "desc": "The day-to-day side of the council. I keep a sponsor pipeline of 100+ B2B contacts, tracked from cold to converted with response rates and follow-ups, and built the sponsorship plan for Kaivalya, the first annual BMS fest (12–14 February 2027): a tracker of 64 target organisations and an outreach playbook. For campus events I track budget against actual spend and turnout, and write it up for council leadership. I also designed and ran a 12-player Swiss-system chess tournament, pairings and tiebreaks included.", "metrics": [["100+", "sponsor contacts tracked"], ["64", "organisations in the Kaivalya tracker"], ["Budget vs actual", "reported after each event"]], "pills": ["Outreach", "Budgeting & P&L", "Excel / Google Sheets", "Event Management"]},
   'headboy': {"img": "images/real/masters-summit-delegation.jpg", "title": "Head Boy — St. Arnold's School, Indore", "meta": ["<span class=\"match\">Head Boy</span>", "Students' Council", "2024 – 25"], "desc": "Led the student council of a 1,000+ student school: the link between students, faculty and administration, with a say in event budgets and planning. I also ran the shortlisting for the school's MUN delegation alongside teachers, scoring 100+ applicants on research quality, communication and past MUN performance, and selecting the top 20.", "metrics": [["1,000+", "students represented"], ["100+ → 20", "MUN delegates, picked by rubric"], ["Event budgets", "planned with faculty"]], "pills": ["Leadership", "Budgeting", "Structured Selection", "Stakeholder Communication"], "proof": ["head-boy-students-council-2024-25"]},
@@ -1019,10 +941,11 @@ document.addEventListener('keydown', e => {
       const cs = document.getElementById('certScroll');
       if (cs && certs.length) {
         cs.innerHTML = certs.map(c =>
-          '<a class="cert-card" href="' + esc(c.img) + '" target="_blank" rel="noopener">' +
+          '<div class="cert-card"><a href="' + esc(c.img) + '" target="_blank" rel="noopener">' +
           '<img src="' + esc(c.thumb) + '" alt="' + esc(c.title) + ' — certificate" loading="lazy" decoding="async">' +
           '<div class="cert-body"><div class="cert-title">' + esc(c.title) + '</div>' +
-          '<div class="cert-sub">' + esc(c.issuer) + ' · ' + esc(c.date) + '</div></div></a>'
+          '<div class="cert-sub">' + esc(c.issuer) + ' · ' + esc(c.date) + '</div></div></a>' +
+          (/^https:\/\//.test(c.verify || '') ? '<a class="cert-verify" href="' + esc(c.verify) + '" target="_blank" rel="noopener">Verify with the issuer ↗</a>' : '') + '</div>'
         ).join('');
         document.getElementById('certificates').hidden = false;
       }
@@ -1053,7 +976,7 @@ document.addEventListener('keydown', e => {
       if (row) row.innerHTML = (data.achievements || []).map((a, i) =>
         '<div class="card-ranked reveal visible">' +
         '<div class="rank-poster" data-modal="ach-' + i + '" tabindex="0" role="button">' +
-        '<div class="rank-pic"><div class="rank-num" aria-hidden="true">' + (i + 1) + '</div><img src="' + esc(a.img) + '" alt="" loading="lazy" decoding="async"></div>' +
+        '<div class="rank-pic"><div class="rank-num" aria-hidden="true">' + (i + 1) + '</div><img src="' + esc(a.poster || a.img) + '" alt="" loading="lazy" decoding="async"></div>' +
         '<div class="poster-body">' +
         '<div class="poster-title">' + esc(a.title) + '</div>' +
         '<div class="poster-sub">' + esc(a.sub) + '</div>' +
@@ -1068,16 +991,23 @@ document.addEventListener('keydown', e => {
       const courses = data.courses || [];
       const cg = document.getElementById('courseGrid');
       if (cg) {
-        cg.innerHTML = courses.map(c => {
+        const card = c => {
           const cert = /cert/i.test(c.type || '');
           const link = /^https?:\/\//i.test(c.link || '') ? c.link : '';
+          const org = cert ? (c.org || '') : ((c.org || '').split(' · ')[1] || '');   // coursework is all IIMK: show the code only
           return '<article class="course-card reveal">' +
-            '<h3>' + esc(c.name || '') + '</h3>' +
-            '<div class="course-org">' + esc(c.org || '') + (c.when ? ' · ' + esc(c.when) : '') + (/progress/i.test(c.status || '') ? ' · in progress' : '') + '</div>' +
+            '<h4>' + esc(c.name || '') + '</h4>' +
+            '<div class="course-org">' + esc([org, c.when].filter(Boolean).join(' · ')) + (/progress/i.test(c.status || '') ? ' · in progress' : '') + '</div>' +
             (c.topics ? '<p>' + esc(c.topics) + '</p>' : '') +
             (link ? '<a class="course-link" href="' + esc(link) + '" target="_blank" rel="noopener">' + (cert ? 'Verify credential' : 'Course details') + ' ↗</a>' : '') +
             '</article>';
-        }).join('');
+        };
+        const groupOf = c => /cert/i.test(c.type || '') ? 'Certificates' : (c.group || 'More courses');
+        const names = [...new Set(courses.map(groupOf))].sort((a, b) => (a === 'Certificates') - (b === 'Certificates'));
+        cg.innerHTML = names.map(n =>
+          '<div class="course-col' + (n === 'Certificates' ? ' wide' : '') + '"><h3>' + esc(n) + '</h3><div>' +
+          courses.filter(c => groupOf(c) === n).map(card).join('') + '</div></div>'
+        ).join('');
         // Staggered in JS: a CSS transition-delay would also delay every hover effect
         const cards = cg.querySelectorAll('.course-card');
         const cobs = new IntersectionObserver(entries => {
